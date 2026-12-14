@@ -276,5 +276,19 @@
    }
   },
   "regression_summary": "3D stage pixel-identical in all 28 en/ru step pairs; sidebar identical below the new switcher row up to a uniform 3px downward shift and one 1px section-border rounding row."
+ },
+ "github_pages_live": {
+  "url": "https://flowinginthewind700.github.io/robonine-alan/",
+  "workflow_run": 49235705727,
+  "pages_assets_http_200": [
+   "/",
+   "/ru.html",
+   "/zh.html",
+   "/cad-0835583bcd547a.bin",
+   "/preview.png",
+   "/NOTICE.txt"
+  ],
+  "live_zh_render_md5": "46be0bc49985d56a117fd7dbdbfbccbd",
+  "identical_to_local_subpath_render": true
  }
 }

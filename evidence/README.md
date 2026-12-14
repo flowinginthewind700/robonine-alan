@@ -89,3 +89,11 @@ rows are confined to the language row itself.
 The third pass also made all page links and asset fetches relative (subpath
 hosting for GitHub Pages) and verified the Chinese page renders identically at
 the domain root and under `/robonine-alan/`.
+
+## GitHub Pages live verification
+
+`pages-live-zh.png` is a headless-Chrome render of
+<https://flowinginthewind700.github.io/robonine-alan/zh.html> after the first
+successful CI/CD deployment (run 49235705727). It is pixel-identical (same
+MD5) to the verified local render under the `/robonine-alan/` subpath. All
+pages and runtime assets return 200 with the exact expected byte sizes.
