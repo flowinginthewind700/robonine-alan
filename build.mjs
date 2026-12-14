@@ -12,6 +12,8 @@ const ASSETS = {
   'rack-data': 'rack-data-b1091f5534de7a.bin',
   'kit-data': 'kit-data-a62cfda847a4b4.bin',
 };
+// Compressed byte sizes, used as progress weights until Content-Length arrives.
+const ASSET_WEIGHTS = { cad: 14243623, 'rack-data': 450450, 'kit-data': 4496860 };
 
 const result = await build({
   entryPoints: ['src/main.js'],
@@ -25,12 +27,26 @@ const app = result.outputFiles[0].text;
 const buildId = createHash('sha256').update(app).digest('hex').slice(0, 16);
 
 const assetLoader = `
-window.alanAssets=Promise.all(Object.entries(${JSON.stringify(ASSETS)}).map(async ([id,path])=>{
- const r=await fetch(path)
- if(!r.ok)throw new Error('HTTP '+r.status)
- const stream=r.body.pipeThrough(new DecompressionStream('gzip'))
- document.getElementById(id).bytes=new Uint8Array(await new Response(stream).arrayBuffer())
-}))
+window.alanProgress=(()=>{const state={assets:{}};const subs=[];let queued=false;
+ const emit=()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;for(const f of subs)f(state)})};
+ return{state,on(f){subs.push(f);f(state)},emit}})();
+window.alanAsset={};
+const weights=${JSON.stringify(ASSET_WEIGHTS)};
+for(const [id,path] of Object.entries(${JSON.stringify(ASSETS)})){
+ window.alanAsset[id]=(async()=>{
+  const st=window.alanProgress.state.assets[id]={got:0,len:weights[id],done:false};
+  const r=await fetch(path,{priority:id==='cad'?'high':'low'})
+  if(!r.ok)throw new Error('HTTP '+r.status)
+  st.len=+r.headers.get('Content-Length')||weights[id];
+  const reader=r.body.getReader();const chunks=[];
+  for(;;){const{done,value}=await reader.read();if(done)break;chunks.push(value);st.got+=value.length;window.alanProgress.emit()}
+  const gz=new Uint8Array(st.got);let o=0;for(const c of chunks){gz.set(c,o);o+=c.length}
+  const stream=new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))
+  const bytes=new Uint8Array(await new Response(stream).arrayBuffer())
+  document.getElementById(id).bytes=bytes;st.done=true;st.got=st.len;window.alanProgress.emit();return bytes;
+ })();
+}
+window.alanAssets=Promise.all(Object.values(window.alanAsset));
 `;
 
 const fill = {

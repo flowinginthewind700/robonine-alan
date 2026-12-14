@@ -33,6 +33,24 @@ const T = STRINGS[pageLang === 'ru' ? 'ru' : pageLang === 'zh' ? 'zh' : 'en'];
 const byId = (id) => document.getElementById(id);
 const vec3 = (...args) => new Vector3(...args);
 
+// Loading progress: byte-weighted across the three payloads, painted on rAF.
+const loadLabel = byId('loadLabel');
+const loadPct = byId('loadPct');
+const loadFill = byId('loadFill');
+if (window.alanProgress && loadFill) {
+  window.alanProgress.on((s) => {
+    let got = 0;
+    let len = 0;
+    for (const id in s.assets) {
+      got += s.assets[id].got;
+      len += s.assets[id].len;
+    }
+    const p = len ? Math.min(1, got / len) : 0;
+    loadFill.style.width = (p * 100).toFixed(1) + '%';
+    loadPct.textContent = Math.round(p * 100) + '%';
+  });
+}
+
 // ---------------------------------------------------------------------------
 // Stage, cameras, lights
 
@@ -618,7 +636,9 @@ const TRAY_DEFAULTS = { TrayL: 920, TrayR: 685 };
 async function loadRack() {
   if (!byId('rack-data')) return;
   const el = byId('rack-data');
-  const bytes = el.bytes || Uint8Array.from(atob(el.textContent), (c) => c.charCodeAt(0));
+  const bytes = window.alanAsset
+    ? await window.alanAsset['rack-data']
+    : el.bytes || Uint8Array.from(atob(el.textContent), (c) => c.charCodeAt(0));
   el.remove();
   const rack = (await new GLTFLoader().parseAsync(bytes.buffer, '')).scene;
   for (const child of [...rack.children]) model.add(child);
@@ -685,9 +705,13 @@ function initRackUI() {
 
 async function load() {
   const cadEl = byId('cad');
-  await window.alanAssets;
-  const bytes =
-    cadEl.bytes || Uint8Array.from(atob(cadEl.textContent.trim()), (c) => c.charCodeAt(0));
+  // Parse the CAD as soon as its bytes land, while the kit payload is still
+  // downloading, instead of waiting for every asset first.
+  const bytes = window.alanAsset
+    ? await window.alanAsset.cad
+    : ((await window.alanAssets),
+      cadEl.bytes || Uint8Array.from(atob(cadEl.textContent.trim()), (c) => c.charCodeAt(0)));
+  if (loadLabel) loadLabel.textContent = T.loadParsing;
   cadEl.remove();
   model = (await new GLTFLoader().parseAsync(bytes.buffer, '')).scene;
   scene.add(model);
@@ -697,6 +721,7 @@ async function load() {
   initWorkspaceButtons();
   applyLayout();
   setView('iso');
+  if (window.alanAsset) await window.alanAsset['kit-data'];
   if (byId('kit-data')) initKits();
   initRackUI();
   byId('load').remove();

@@ -47,6 +47,7 @@ export const STRINGS = {
     adapter: 'Exposed adapter mount.',
     noArms: 'No arms',
     decimalSeparator: '.',
+    loadParsing: 'Parsing model…',
   },
   ru: {
     exitCamera: 'Назад к сборке',
@@ -93,6 +94,7 @@ export const STRINGS = {
     adapter: 'Показано крепление для сменной пластины.',
     noArms: 'Без рук',
     decimalSeparator: ',',
+    loadParsing: 'Разбор модели…',
   },
   zh: {
     exitCamera: '退出相机',
@@ -139,5 +141,6 @@ export const STRINGS = {
     adapter: '显示转接板安装座。',
     noArms: '无机械臂',
     decimalSeparator: '.',
+    loadParsing: '正在解析模型…',
   },
 };

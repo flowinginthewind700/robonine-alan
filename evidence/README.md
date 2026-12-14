@@ -109,6 +109,24 @@ viewer) was extracted into `src/d01/` and rebuilt trilingually under `/d01/`.
   needed normalising for the string pick, and long Russian pair-button labels
   needed `white-space: normal` to avoid overflowing the sidebar.
 
+## Loading progress (fifth pass)
+
+The Alan boot path gained a byte-weighted progress bar and parse/download
+overlap. Verified against a rate-limited local mirror (~1.2 MB/s):
+
+- `walkthrough-progress/` — screenshots at 2.5 s / 6.5 s / 11.5 s / 25.5 s on
+  the English page (34% → 99% → scene visible, bar removed) and a Chinese
+  mid-load frame (`step-zh-mid.png`, "正在下载 3D 装配… 40%").
+- `rebuild-progress/` — default captures at 4 widths after the change;
+  `walkthrough-regression-progress/` — the 14-step interaction script.
+  Regression vs the original: 3D stage pixel-identical in 14/14 steps and at
+  1440/830; mobile stage identical with the sidebar matching at the usual
+  3 px language-row shift (mismatch rows confined to the language row and
+  section-border rounding).
+- Note: an early "syntax error" sighting was a bug in the throwaway
+  rate-limited test server (buffer reuse across async writes), not in the
+  site; fixed and re-verified.
+
 ## GitHub Pages live verification
 
 `pages-live-zh.png` is a headless-Chrome render of

@@ -1,0 +1,291 @@
+{
+  "id": "ev_b03968fb08b48d0461ef22fd53b797169f9b91e497e5495b60da377d36613676",
+  "subject": {
+    "kind": "website",
+    "name": "http://localhost:8080/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": true,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      830,
+      650,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 8,
+      "images": 0,
+      "links": 5,
+      "outline": 79
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 41,
+          "value": "#ffffff"
+        },
+        {
+          "count": 2,
+          "value": "#1b1b1b"
+        }
+      ],
+      "css_variables": {},
+      "font_faces": [],
+      "font_sizes": [
+        {
+          "count": 41,
+          "value": "14px"
+        },
+        {
+          "count": 25,
+          "value": "12px"
+        },
+        {
+          "count": 7,
+          "value": "13px"
+        },
+        {
+          "count": 7,
+          "value": "16px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "38px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 67,
+          "value": "400"
+        },
+        {
+          "count": 10,
+          "value": "700"
+        },
+        {
+          "count": 5,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 82,
+          "value": "\"Segoe UI\", Arial, sans-serif"
+        }
+      ],
+      "max_widths": [],
+      "radii": [
+        {
+          "count": 35,
+          "value": "7px"
+        },
+        {
+          "count": 2,
+          "value": "6px"
+        },
+        {
+          "count": 1,
+          "value": "11px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.04) 0px 4px 12px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 87,
+          "value": "8px"
+        },
+        {
+          "count": 59,
+          "value": "10px"
+        },
+        {
+          "count": 48,
+          "value": "3px"
+        },
+        {
+          "count": 43,
+          "value": "6px"
+        },
+        {
+          "count": 26,
+          "value": "5px"
+        },
+        {
+          "count": 10,
+          "value": "7px"
+        },
+        {
+          "count": 9,
+          "value": "14px"
+        },
+        {
+          "count": 8,
+          "value": "18px"
+        },
+        {
+          "count": 7,
+          "value": "19px"
+        },
+        {
+          "count": 2,
+          "value": "4px"
+        },
+        {
+          "count": 2,
+          "value": "26px"
+        },
+        {
+          "count": 2,
+          "value": "23px"
+        },
+        {
+          "count": 1,
+          "value": "15px"
+        },
+        {
+          "count": 1,
+          "value": "12px"
+        },
+        {
+          "count": 1,
+          "value": "11px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 33,
+          "value": "#181818"
+        },
+        {
+          "count": 22,
+          "value": "#202020"
+        },
+        {
+          "count": 11,
+          "value": "#777777"
+        },
+        {
+          "count": 7,
+          "value": "#62625f"
+        },
+        {
+          "count": 5,
+          "value": "#666666"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff"
+        },
+        {
+          "count": 1,
+          "value": "#61615d"
+        },
+        {
+          "count": 1,
+          "value": "#575754"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 666509,
+    "output_directory": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/rebuild-progress",
+    "own_browser": true,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 900,
+        "sha256": "0aa9d176f693f9d129b0da36534b53f5627e367a3bf6f687e545d9c2c010b409",
+        "width": 1440
+      },
+      {
+        "css_width": 830,
+        "cut": false,
+        "file": "screenshot-830.png",
+        "height": 900,
+        "sha256": "ce8c546b6486e2ad114032f5f69a189ca985fbe096a84b5c9772538d5c283b45",
+        "width": 830
+      },
+      {
+        "css_width": 650,
+        "cut": false,
+        "file": "screenshot-650.png",
+        "height": 2248,
+        "sha256": "dc9732da54983ea04e43282891a9e4fa4a0ba7c1e848873213f32b9d588c6d65",
+        "width": 650
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 2287,
+        "sha256": "cc0de5c90d56d872565f2ddd2439f43b1334b64f0ba415bf69f812c3c06a437f",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Alan R06 · 13 components · Robonine",
+    "url": "http://localhost:8080/"
+  },
+  "summary": "Captured http://localhost:8080/: 4 screenshot(s), 79 outline items, 8 headings, 0 images, 5 links, 0 forms → /Users/yongtaof/dev/GitHub/robonine-alan/evidence/rebuild-progress.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    },
+    {
+      "code": "own_browser",
+      "message": "Opened in a new tab of your own browser: pages show what that browser is signed in to, so screenshots and page text may show your own account's data."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://localhost:8080/"
+    },
+    {
+      "kind": "path",
+      "value": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/rebuild-progress"
+    }
+  ],
+  "links": []
+}

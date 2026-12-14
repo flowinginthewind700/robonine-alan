@@ -6,3 +6,9 @@ aside .lang{flex-wrap:wrap;gap:8px}
 .lang-switch [aria-current]{color:#181818;font-weight:600}
 .lang-links{display:flex;gap:10px;align-items:center}
 @media(max-width:650px){#stage{position:sticky;top:0;height:54svh;z-index:2}aside{padding:15px 20px}nav button{font-size:12px}#stage header{top:8px}#stage header h1{font-size:20px;margin:3px 0}#stage header strong{font-size:14px}}
+
+#load .load-card{width:min(320px,86%);background:#fffe;border:1px solid #dedede;border-radius:11px;padding:12px 14px;box-shadow:0 4px 12px #0000000a;display:flex;flex-direction:column;gap:8px}
+.load-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:12px;color:#575754}
+.load-pct{font-variant-numeric:tabular-nums;font-weight:600;color:#181818}
+.load-track{height:3px;background:#e8e8e6;border-radius:2px;overflow:hidden}
+.load-fill{height:100%;width:0;background:#1b1b1b;border-radius:2px;transition:width .25s ease}

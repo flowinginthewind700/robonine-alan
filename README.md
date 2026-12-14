@@ -67,6 +67,14 @@ All page links and asset fetches are relative, so the built site works both at
 a domain root and under a subpath such as GitHub Pages'
 `/<repo>/`.
 
+## Loading
+
+The Alan page streams its three gzip payloads with a byte-weighted progress
+bar (trilingual: download percent, then a "parsing model" phase) instead of a
+static "Loading…" line. The CAD model is parsed as soon as its bytes arrive,
+overlapping the remaining kit download, and the CAD fetch is prioritised over
+the kit payload.
+
 ## CI/CD
 
 `.github/workflows/deploy.yml` runs on every push to `main` (and on PRs, build
