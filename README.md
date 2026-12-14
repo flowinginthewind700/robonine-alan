@@ -1,0 +1,59 @@
+# Robonine Alan R06 — rebuilt source
+
+Code-level reproduction of the public site <https://robonine-alan.vercel.app/>
+(English `/` and Russian `/ru.html`): an interactive 3D configurator for the
+Robonine Alan R06 dual-arm mobile robot, built on Three.js r180.
+
+The original site ships as one self-contained HTML file per locale: inline CSS,
+inline JSON data, and an esbuild-minified IIFE bundle (Three.js + GLTFLoader +
+OrbitControls + app code). Three gzipped payloads are fetched at runtime and
+gunzipped in the browser with `DecompressionStream`:
+
+| Asset | Content |
+| --- | --- |
+| `cad-0835583bcd547a.bin` | GLB of the full R06 assembly (~35 MB unpacked) |
+| `rack-data-b1091f5534de7a.bin` | GLB of the rear rails and shelves |
+| `kit-data-a62cfda847a4b4.bin` | quantized Int16 mesh tables for swappable arm kits |
+
+## What is in this repo
+
+- `src/main.js` — the app logic, reconstructed as readable ES-module source
+  (viewer, exploded view, mount height, part visibility/isolation, picking and
+  measurement, workspace reach samples, arm-kit swapping, rear-rack UI).
+- `src/strings.js` — the English/Russian UI strings (the original shipped two
+  bundles differing only in these strings; here one source serves both).
+- `src/styles*.css`, `src/template*.html` — page styles and markup per locale.
+- `src/data/samples.json`, `src/data/kit-index.json` — the inline data blocks.
+- `assets/` — the runtime payloads, `preview.png`, and `NOTICE.txt` exactly as
+  served by the site.
+- `build.mjs` — bundles `src/` with esbuild and inlines everything back into
+  single-file pages, reproducing the original artifact structure.
+- `site/` — the built pages (committed, ready to serve statically).
+- `reference/` — the original delivered `index.html` / `ru.html`, kept byte-for-byte
+  for provenance and comparison.
+- `evidence/` — craft-anything captures of the live site and of the rebuild
+  (screenshots, design tokens, layout, pixel comparison).
+
+## Build and run
+
+```sh
+npm install
+npm run build     # regenerates site/index.html and site/ru.html
+npm run serve     # http://localhost:8080/
+```
+
+Any static file server works for `site/`; the `.bin` files must be served as
+plain bytes (they are gzip payloads the page decompresses itself).
+
+## Provenance and verification
+
+Captured and compared with [craft-anything](https://github.com/storytold/craft-anything)
+(`web_site_open`, `web_site_capture`, `web_walkthrough_record`,
+`web_pixels_compare`): 20/20 screenshot pairs pixel-identical — the English
+page at 1440/830/650/390 px, the Russian page at 1440/390 px, and 14 scripted
+interaction steps (explode, views, workspace points, camera, lift, racks,
+kit swaps, reset). See `evidence/README.md` and `evidence/comparison.json`.
+
+The arm-kit geometry carries the upstream attributions recorded in
+`assets/NOTICE.txt` (SO-101 Apache-2.0, YAM MIT, PiPER-X MIT; Three.js MIT).
+This repository is a private study/rebuild of the publicly served page.

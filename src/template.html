@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Robonine Alan · 3D</title>
+<style>{{STYLES}}</style><meta name="description" content="Explore Alan R06, a dual-arm mobile robot by Robonine. Swap arms, adjust the lift and inspect the 3D assembly.">
+<meta property="og:title" content="Robonine Alan R06 · 3D">
+<meta property="og:image" content="https://robonine-alan.vercel.app/preview.png">
+<meta property="og:image:alt" content="Front and rear views of the Alan R06 robot with instrument shelves">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="940">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="/">
+<link rel="alternate" hreflang="en" href="/ru.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6'/%3E%3Ctext x='7' y='24' fill='white' font-size='22' font-family='Arial' font-weight='bold'%3ER%3C/text%3E%3C/svg%3E">
+<style>{{STYLES_EXTRA}}</style><meta name="alan-build" content="{{BUILD_ID}}"></head><body>
+<div id="stage"><header><strong>Robonine</strong><span>R06 &nbsp; / &nbsp; 3D</span><h1>Alan</h1><small>2 × SO-ARM102 · 460 mm</small></header><div id="load">Loading the 3D assembly…</div>
+<div id="guide">Drag to orbit<br>Right-drag to pan<br>Scroll to zoom</div>
+<span id="aim" hidden style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;text-shadow:0 0 3px #000;font-size:26px;pointer-events:none">+</span><nav><button data-v="iso" class="active">3D</button><button data-v="front">Front</button><button data-v="side">Side</button><button data-v="top">Top</button><button data-v="back">Rear</button></nav></div>
+<aside><div class="lang"><a href="/ru.html">Русский</a><a href="/preview.png" target="_blank" rel="noopener">Preview</a><a href="/NOTICE.txt">Licenses</a></div><section><h2>Rear rails</h2>
+<small>20 × 20 mm · 6 mm T-slot · 156 mm centres</small>
+<div class="row" style="margin:10px 0 6px"><button id="angleRear">Rear view</button><button id="railsOnly">Isolate</button></div>
+<button id="bothTrays" style="width:100%">Show both shelves</button><label style="margin-top:10px"><input type="checkbox" id="TrayL">Left shelf<output id="TrayLHeight">920 mm</output></label>
+<input type="range" aria-label="Shelf height L" min="400" max="1280" value="920" step="5" id="TrayLZ"><label style="margin-top:10px"><input type="checkbox" id="TrayR">Right shelf<output id="TrayRHeight">685 mm</output></label>
+<input type="range" aria-label="Shelf height R" min="400" max="1280" value="685" step="5" id="TrayRZ"></section><script id="rack-data" type="application/octet-stream"></script><section><h2>Arms</h2>
+<style>{{STYLES_KIT}}</style>
+<label>Left<select id="kitL"></select></label><label style="margin:7px 0">Right<select id="kitR"></select></label>
+<div class="row"><button id="pairKit">Match left</button><button id="nextKit">Next pair</button></div><small id="kitStatus"></small></section><section><h2>Carriage camera</h2><div class="row" style="margin-bottom:8px"><button id="eye">Camera view</button><button id="bracket">Mount</button></div>
+<small>45° down · 360 mm above the mounts. Assumed vertical field of view 72°.</small></section><section><h2>Workspace</h2>
+<div class="row"><button id="frame">Top of frame</button><button id="mobile">Base</button></div>
+<div class="row" style="margin:6px 0"><button id="single">Overlap</button><button id="paired">Both arms</button></div>
+<small id="info">460 mm between shoulder axes. Both arms face forward.</small>
+<script id="samples" type="application/json">{{SAMPLES}}</script></section><script id="kit-index" type="application/json">{{KIT_INDEX}}</script><script id="kit-data" type="application/octet-stream"></script><section><h2>Layout</h2>
+<label for="lift">Mount height <output id="height">790 mm</output></label><input type="range" id="lift" min="390" max="1190" step="5" value="790">
+<div class="row" style="margin-top:6px"><button data-z="390">390</button><button data-z="790">790</button><button data-z="1190">1190</button></div>
+<label style="margin-top:12px" for="split">Exploded view <output id="pct">0%</output></label><input type="range" id="split" min="0" max="100" value="0">
+<div class="row" style="margin-top:6px"><button id="expand">Explode</button><button id="collapse">Assemble</button></div>
+</section>
+<section><h2>Components</h2><div id="parts"></div><div class="row"><button id="open">Hide covers</button><button id="all">Show all</button></div></section>
+<section><h2 id="what">Dimensions</h2><div id="pick"><span id="name">Full assembly</span><br><strong id="size"></strong></div><small>Length × width × height, mm.<br>Select a part to measure it. Double-click to focus.</small></section>
+<button class="strong" id="reset">Reset view</button>
+<p><small>Layout model with simplified electronics and hardware. Use the STEP files for precise measurements.</small></p>
+</aside>
+<script id="cad" type="application/octet-stream"></script>
+<script>{{ASSET_LOADER}}</script><script>window.addEventListener('error',e=>{document.getElementById('load').textContent='3D error. '+e.message});</script>
+<script>{{APP}}</script></body></html>

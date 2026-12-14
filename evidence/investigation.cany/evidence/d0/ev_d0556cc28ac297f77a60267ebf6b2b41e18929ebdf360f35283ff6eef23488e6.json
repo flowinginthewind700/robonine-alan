@@ -1,0 +1,281 @@
+{
+  "id": "ev_d0556cc28ac297f77a60267ebf6b2b41e18929ebdf360f35283ff6eef23488e6",
+  "subject": {
+    "kind": "website",
+    "name": "http://localhost:8081/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      830,
+      650,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 8,
+      "images": 0,
+      "links": 3,
+      "outline": 54
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 30,
+          "value": "#ffffff"
+        },
+        {
+          "count": 2,
+          "value": "#1b1b1b"
+        },
+        {
+          "count": 1,
+          "value": "#eeeeee"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 29,
+          "value": "14px"
+        },
+        {
+          "count": 11,
+          "value": "12px"
+        },
+        {
+          "count": 7,
+          "value": "13px"
+        },
+        {
+          "count": 7,
+          "value": "16px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "38px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 42,
+          "value": "400"
+        },
+        {
+          "count": 9,
+          "value": "700"
+        },
+        {
+          "count": 5,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 56,
+          "value": "\"Segoe UI\", Arial, sans-serif"
+        }
+      ],
+      "max_widths": [],
+      "radii": [
+        {
+          "count": 24,
+          "value": "7px"
+        },
+        {
+          "count": 2,
+          "value": "6px"
+        },
+        {
+          "count": 1,
+          "value": "11px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.04) 0px 4px 12px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 62,
+          "value": "8px"
+        },
+        {
+          "count": 55,
+          "value": "10px"
+        },
+        {
+          "count": 21,
+          "value": "6px"
+        },
+        {
+          "count": 10,
+          "value": "7px"
+        },
+        {
+          "count": 9,
+          "value": "14px"
+        },
+        {
+          "count": 8,
+          "value": "18px"
+        },
+        {
+          "count": 7,
+          "value": "19px"
+        },
+        {
+          "count": 5,
+          "value": "12px"
+        },
+        {
+          "count": 4,
+          "value": "5px"
+        },
+        {
+          "count": 4,
+          "value": "3px"
+        },
+        {
+          "count": 2,
+          "value": "4px"
+        },
+        {
+          "count": 2,
+          "value": "26px"
+        },
+        {
+          "count": 2,
+          "value": "23px"
+        },
+        {
+          "count": 1,
+          "value": "15px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 22,
+          "value": "#202020"
+        },
+        {
+          "count": 21,
+          "value": "#181818"
+        },
+        {
+          "count": 6,
+          "value": "#62625f"
+        },
+        {
+          "count": 3,
+          "value": "#666666"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff"
+        },
+        {
+          "count": 1,
+          "value": "#61615d"
+        },
+        {
+          "count": 1,
+          "value": "#575754"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/original",
+    "own_browser": false,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 900,
+        "sha256": "67d90b2a39d9bdfd73b1cf0d7103b0253b0d1273628711e17d291c890cb65548",
+        "width": 1440
+      },
+      {
+        "css_width": 830,
+        "cut": false,
+        "file": "screenshot-830.png",
+        "height": 900,
+        "sha256": "513435564d8240e48261b22536603a31a051f4515397b0080ba38f0decfd8690",
+        "width": 830
+      },
+      {
+        "css_width": 650,
+        "cut": false,
+        "file": "screenshot-650.png",
+        "height": 1940,
+        "sha256": "78681bb4fe7c2801a014304b5c71f560d4203027f97df06dcc55530003fe7e89",
+        "width": 650
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 1979,
+        "sha256": "cc99e69f09bade2dd161f613608fd97a6cc20d0705289029fa50207fe2f96cf2",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Robonine Alan · 3D",
+    "url": "http://localhost:8081/"
+  },
+  "summary": "Captured http://localhost:8081/: 4 screenshot(s), 54 outline items, 8 headings, 0 images, 3 links, 0 forms → /Users/yongtaof/dev/GitHub/robonine-alan/evidence/original.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://localhost:8081/"
+    },
+    {
+      "kind": "path",
+      "value": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/original"
+    }
+  ],
+  "links": []
+}

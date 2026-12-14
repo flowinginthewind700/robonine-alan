@@ -1,0 +1,44 @@
+{
+ "continue_with": "core_evidence_browse",
+ "detail": "summary",
+ "limit_bytes": 8388608,
+ "reason": "the complete result is over this connection's response budget; the full record is retained",
+ "record": {
+  "carries_target_content": false,
+  "confidence": "observed",
+  "coverage": {
+   "examined": 14,
+   "status": "complete",
+   "total": 14
+  },
+  "evidence_id": "ev_39268320cdb97d8d2fcfe3d5314e439c49f9b301c7b3c7a495beb65fa01656f4",
+  "limitations": [
+   {
+    "code": "controlled_run",
+    "message": "This is one controlled run of scripted steps; different steps or timing would show different behaviour."
+   },
+   {
+    "code": "values_not_kept",
+    "message": "Request/response bodies are reduced to outlines, cookies and auth headers are dropped, and declared secrets are redacted in every encoding."
+   }
+  ],
+  "lists": {
+   "cookies_set": 0,
+   "dialogs": 0,
+   "failed": 0,
+   "steps": 14
+  },
+  "operation": "web_walkthrough_record",
+  "subject": {
+   "kind": "website",
+   "name": "about:blank"
+  },
+  "summary": "Ran 14 of 14 scripted step(s) on about:blank."
+ },
+ "saved_evidence": {
+  "evidence_id": "ev_39268320cdb97d8d2fcfe3d5314e439c49f9b301c7b3c7a495beb65fa01656f4",
+  "kind": "saved",
+  "uri": "evidence://ev_39268320cdb97d8d2fcfe3d5314e439c49f9b301c7b3c7a495beb65fa01656f4"
+ },
+ "summary": "Ran 14 of 14 scripted step(s) on about:blank."
+}

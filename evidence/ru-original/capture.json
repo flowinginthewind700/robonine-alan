@@ -1,0 +1,1320 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 1,
+      "navigation": 1
+    },
+    "lang": "ru",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": []
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 30,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "#1b1b1b"
+      },
+      {
+        "count": 1,
+        "value": "#eeeeee"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 29,
+        "value": "14px"
+      },
+      {
+        "count": 11,
+        "value": "12px"
+      },
+      {
+        "count": 7,
+        "value": "13px"
+      },
+      {
+        "count": 7,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 42,
+        "value": "400"
+      },
+      {
+        "count": 9,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "600"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 56,
+        "value": "\"Segoe UI\", Arial, sans-serif"
+      }
+    ],
+    "max_widths": [],
+    "radii": [
+      {
+        "count": 24,
+        "value": "7px"
+      },
+      {
+        "count": 2,
+        "value": "6px"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.04) 0px 4px 12px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 62,
+        "value": "8px"
+      },
+      {
+        "count": 55,
+        "value": "10px"
+      },
+      {
+        "count": 21,
+        "value": "6px"
+      },
+      {
+        "count": 10,
+        "value": "7px"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "18px"
+      },
+      {
+        "count": 7,
+        "value": "19px"
+      },
+      {
+        "count": 5,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "5px"
+      },
+      {
+        "count": 4,
+        "value": "3px"
+      },
+      {
+        "count": 2,
+        "value": "4px"
+      },
+      {
+        "count": 2,
+        "value": "26px"
+      },
+      {
+        "count": 2,
+        "value": "23px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 22,
+        "value": "#202020"
+      },
+      {
+        "count": 21,
+        "value": "#181818"
+      },
+      {
+        "count": 6,
+        "value": "#62625f"
+      },
+      {
+        "count": 3,
+        "value": "#666666"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#61615d"
+      },
+      {
+        "count": 1,
+        "value": "#575754"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Alan"
+    },
+    {
+      "level": 2,
+      "text": "Задние профили"
+    },
+    {
+      "level": 2,
+      "text": "Манипуляторы"
+    },
+    {
+      "level": 2,
+      "text": "Камера на каретке"
+    },
+    {
+      "level": 2,
+      "text": "Рабочая зона"
+    },
+    {
+      "level": 2,
+      "text": "Компоновка"
+    },
+    {
+      "level": 2,
+      "text": "Состав модели"
+    },
+    {
+      "level": 2,
+      "text": "Габариты"
+    }
+  ],
+  "lang": "ru",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "h": 103,
+          "heading": "Alan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 160,
+          "y": 27
+        },
+        {
+          "background": "#ffffff",
+          "gap": 4,
+          "h": 43,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 4,
+          "tag": "nav",
+          "w": 315,
+          "y": 829
+        },
+        {
+          "background": "#ffffff",
+          "h": 900,
+          "heading": "Задние профили",
+          "pad": [
+            26,
+            23,
+            26,
+            23
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 300,
+          "y": 0
+        },
+        {
+          "h": 278,
+          "heading": "Задние профили",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 58
+        },
+        {
+          "h": 191,
+          "heading": "Манипуляторы",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 253,
+          "y": 355
+        },
+        {
+          "h": 131,
+          "heading": "Камера на каретке",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 565
+        },
+        {
+          "h": 169,
+          "heading": "Рабочая зона",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 716
+        },
+        {
+          "h": 235,
+          "heading": "Компоновка",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 253,
+          "y": 904
+        },
+        {
+          "h": 85,
+          "heading": "Состав модели",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 1158
+        },
+        {
+          "h": 151,
+          "heading": "Габариты",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 253,
+          "y": 1262
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 14,
+        "h1": 38,
+        "h2": 16,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "h": 42,
+          "heading": "Alan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 122,
+          "y": 8
+        },
+        {
+          "background": "#ffffff",
+          "gap": 4,
+          "h": 42,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 4,
+          "tag": "nav",
+          "w": 260,
+          "y": 433
+        },
+        {
+          "background": "#ffffff",
+          "h": 1512,
+          "heading": "Задние профили",
+          "pad": [
+            15,
+            20,
+            15,
+            20
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 390,
+          "y": 486
+        },
+        {
+          "h": 278,
+          "heading": "Задние профили",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 533
+        },
+        {
+          "h": 175,
+          "heading": "Манипуляторы",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 830
+        },
+        {
+          "h": 131,
+          "heading": "Камера на каретке",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 1024
+        },
+        {
+          "h": 150,
+          "heading": "Рабочая зона",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 1175
+        },
+        {
+          "h": 235,
+          "heading": "Компоновка",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 350,
+          "y": 1344
+        },
+        {
+          "h": 96,
+          "heading": "Состав модели",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 1598
+        },
+        {
+          "h": 151,
+          "heading": "Габариты",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 350,
+          "y": 1713
+        }
+      ],
+      "page_h": 1998,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 20,
+        "h2": 16,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://localhost:8081/",
+      "text": "English"
+    },
+    {
+      "href": "http://localhost:8081/preview.png",
+      "text": "Превью"
+    },
+    {
+      "href": "http://localhost:8081/NOTICE.txt",
+      "text": "Лицензии"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 103,
+        "w": 160,
+        "x": 32,
+        "y": 27
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 160,
+        "x": 32,
+        "y": 65
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "38px 700",
+      "tag": "h1",
+      "text": "Alan"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 43,
+        "w": 315,
+        "x": 413,
+        "y": 829
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "background": "#1b1b1b",
+      "box": {
+        "h": 31,
+        "w": 37,
+        "x": 419,
+        "y": 835
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "3D"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 31,
+        "w": 73,
+        "x": 459,
+        "y": 835
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Спереди"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 31,
+        "w": 56,
+        "x": 536,
+        "y": 835
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Сбоку"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 31,
+        "w": 63,
+        "x": 596,
+        "y": 835
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Сверху"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 31,
+        "w": 57,
+        "x": 664,
+        "y": 835
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Сзади"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 900,
+        "w": 300,
+        "x": 1140,
+        "y": 0
+      },
+      "color": "#181818",
+      "depth": 2,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 39,
+        "x": 1164,
+        "y": 26
+      },
+      "color": "#666666",
+      "depth": 4,
+      "font": "12px 400",
+      "href": "http://localhost:8081/",
+      "tag": "a",
+      "text": "English"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 44,
+        "x": 1262,
+        "y": 26
+      },
+      "color": "#666666",
+      "depth": 4,
+      "font": "12px 400",
+      "href": "http://localhost:8081/preview.png",
+      "tag": "a",
+      "text": "Превью"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 54,
+        "x": 1363,
+        "y": 26
+      },
+      "color": "#666666",
+      "depth": 4,
+      "font": "12px 400",
+      "href": "http://localhost:8081/NOTICE.txt",
+      "tag": "a",
+      "text": "Лицензии"
+    },
+    {
+      "box": {
+        "h": 278,
+        "w": 253,
+        "x": 1164,
+        "y": 58
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 58
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Задние профили"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 119
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Вид сзади"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 119
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Отдельно"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 253,
+        "x": 1164,
+        "y": 159
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Показать обе полки"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 206
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 235
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 268
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 297
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "box": {
+        "h": 191,
+        "w": 253,
+        "x": 1164,
+        "y": 355
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 355
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Манипуляторы"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 204,
+        "x": 1213,
+        "y": 387
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "14px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 197,
+        "x": 1220,
+        "y": 428
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "14px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 477
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Обе как левая"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 124,
+        "x": 1294,
+        "y": 469
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Следующая пара"
+    },
+    {
+      "box": {
+        "h": 131,
+        "w": 253,
+        "x": 1164,
+        "y": 565
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 565
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Камера на каретке"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 597
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Вид из камеры"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 597
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Стойка"
+    },
+    {
+      "box": {
+        "h": 169,
+        "w": 253,
+        "x": 1164,
+        "y": 716
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 716
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Рабочая зона"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 748
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Рама сверху"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 748
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "База"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 788
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Пересечение"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 788
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Две руки"
+    },
+    {
+      "box": {
+        "h": 235,
+        "w": 253,
+        "x": 1164,
+        "y": 904
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 904
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Компоновка"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 962
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 80,
+        "x": 1164,
+        "y": 988
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "390"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 80,
+        "x": 1250,
+        "y": 988
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "790"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 80,
+        "x": 1337,
+        "y": 988
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "1190"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 1060
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 1086
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Разнести"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 1086
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Собрать"
+    },
+    {
+      "box": {
+        "h": 85,
+        "w": 253,
+        "x": 1164,
+        "y": 1158
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 1158
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Состав модели"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 1190
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Без кожухов"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 1190
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Все узлы"
+    },
+    {
+      "box": {
+        "h": 151,
+        "w": 253,
+        "x": 1164,
+        "y": 1262
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 1262
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Габариты"
+    },
+    {
+      "background": "#1b1b1b",
+      "box": {
+        "h": 34,
+        "w": 253,
+        "x": 1164,
+        "y": 1432
+      },
+      "color": "#ffffff",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Исходный вид"
+    },
+    {
+      "box": {
+        "h": 58,
+        "w": 253,
+        "x": 1164,
+        "y": 1480
+      },
+      "color": "#181818",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Компоновочная модель. Электроника и покупные узлы упрощены. Для точных измерений используйте STEP."
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "RobonineR06 / 3D Alan 2 × SO-ARM102 · 460 мм Ошибка 3D. Uncaught Error: Error creating WebGL context. Левая кнопка — вращение Правая — перемещение Колесо — масштаб 3D Спереди Сбоку Сверху Сзади English Превью Лицензии Задние профили 20 × 20 мм · Т-паз 6 мм · оси через 156 мм Вид сзади Отдельно Показать обе полки Левая полка 920 мм Правая полка 685 мм Манипуляторы Слева Справа Обе как левая Следующая пара Камера на каретке Вид из камеры Стойка Наклон вниз 45° · над площадками 360 мм. Условный вертикальный угол обзора 72°. Рабочая зона Рама сверху База Пересечение Две руки Оси через 460 мм. Обе руки направлены вперёд. Компоновка Высота площадок 790 мм 390 790 1190 Разнос узлов 0% Разнести Собрать Состав модели Без кожухов Все узлы Габариты Вся сборка Длина × ширина × высота, мм. Щелчок по детали показывает размеры. Двойной щелчок приближает её. Исходный вид Компоновочная модель. Электроника и покупные узлы упрощены. Для точных измерений используйте STEP.",
+  "title": "Robonine Alan · 3D",
+  "url": "http://localhost:8081/ru.html",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

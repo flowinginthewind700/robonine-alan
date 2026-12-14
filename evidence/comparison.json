@@ -1,0 +1,146 @@
+{
+ "tool": "craft-anything web_pixels_compare",
+ "tolerance": 8,
+ "comparisons": {
+  "en-default-1440": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "en-default-830": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 747000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "en-default-650": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1261000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "en-default-390": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 771810,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "ru-default-1440": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "ru-default-390": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 779220,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-load": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-explode": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-front": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-workspace": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-base": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-camera": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-mount": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-lift1190": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-rails": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-trays": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-kitso": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-kitnext": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-reset": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  },
+  "walkthrough-settled": {
+   "identical": true,
+   "differing_pixels": 0,
+   "total_pixels": 1296000,
+   "layout_similarity": 1.0,
+   "perceptual_similarity": 1.0
+  }
+ }
+}

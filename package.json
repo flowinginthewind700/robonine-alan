@@ -1,0 +1,17 @@
+{
+  "name": "robonine-alan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rebuilt source of the Robonine Alan R06 3D configurator (robonine-alan.vercel.app)",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Robonine Alan · 3D</title>
+<style>{{STYLES}}</style><meta name="description" content="Explore Alan R06, a dual-arm mobile robot by Robonine. Swap arms, adjust the lift and inspect the 3D assembly.">
+<meta property="og:title" content="Robonine Alan R06 · 3D">
+<meta property="og:image" content="https://robonine-alan.vercel.app/preview.png">
+<meta property="og:image:alt" content="Front and rear views of the Alan R06 robot with instrument shelves">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="940">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="/">
+<link rel="alternate" hreflang="ru" href="/ru.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6'/%3E%3Ctext x='7' y='24' fill='white' font-size='22' font-family='Arial' font-weight='bold'%3ER%3C/text%3E%3C/svg%3E">
+<style>{{STYLES_EXTRA}}</style><meta name="alan-build" content="{{BUILD_ID}}"></head><body>
+<div id="stage"><header><strong>Robonine</strong><span>R06 &nbsp; / &nbsp; 3D</span><h1>Alan</h1><small>2 × SO-ARM102 · 460 мм</small></header><div id="load">Загрузка сборки…</div>
+<div id="guide">Левая кнопка — вращение<br>Правая — перемещение<br>Колесо — масштаб</div>
+<span id="aim" hidden style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;text-shadow:0 0 3px #000;font-size:26px;pointer-events:none">+</span><nav><button data-v="iso" class="active">3D</button><button data-v="front">Спереди</button><button data-v="side">Сбоку</button><button data-v="top">Сверху</button><button data-v="back">Сзади</button></nav></div>
+<aside><div class="lang"><a href="/">English</a><a href="/preview.png" target="_blank" rel="noopener">Превью</a><a href="/NOTICE.txt">Лицензии</a></div><section><h2>Задние профили</h2>
+<small>20 × 20 мм · Т-паз 6 мм · оси через 156 мм</small>
+<div class="row" style="margin:10px 0 6px"><button id="angleRear">Вид сзади</button><button id="railsOnly">Отдельно</button></div>
+<button id="bothTrays" style="width:100%">Показать обе полки</button><label style="margin-top:10px"><input type="checkbox" id="TrayL">Левая полка<output id="TrayLHeight">920 мм</output></label>
+<input type="range" aria-label="Высота полки L" min="400" max="1280" value="920" step="5" id="TrayLZ"><label style="margin-top:10px"><input type="checkbox" id="TrayR">Правая полка<output id="TrayRHeight">685 мм</output></label>
+<input type="range" aria-label="Высота полки R" min="400" max="1280" value="685" step="5" id="TrayRZ"></section><script id="rack-data" type="application/octet-stream"></script><section><h2>Манипуляторы</h2>
+<style>{{STYLES_KIT}}</style>
+<label>Слева<select id="kitL"></select></label><label style="margin:7px 0">Справа<select id="kitR"></select></label>
+<div class="row"><button id="pairKit">Обе как левая</button><button id="nextKit">Следующая пара</button></div><small id="kitStatus"></small></section><section><h2>Камера на каретке</h2><div class="row" style="margin-bottom:8px"><button id="eye">Вид из камеры</button><button id="bracket">Стойка</button></div>
+<small>Наклон вниз 45° · над площадками 360 мм. Условный вертикальный угол обзора 72°.</small></section><section><h2>Рабочая зона</h2>
+<div class="row"><button id="frame">Рама сверху</button><button id="mobile">База</button></div>
+<div class="row" style="margin:6px 0"><button id="single">Пересечение</button><button id="paired">Две руки</button></div>
+<small id="info">Оси через 460 мм. Обе руки направлены вперёд.</small>
+<script id="samples" type="application/json">{{SAMPLES}}</script></section><script id="kit-index" type="application/json">{{KIT_INDEX}}</script><script id="kit-data" type="application/octet-stream"></script><section><h2>Компоновка</h2>
+<label for="lift">Высота площадок <output id="height">790 мм</output></label><input type="range" id="lift" min="390" max="1190" step="5" value="790">
+<div class="row" style="margin-top:6px"><button data-z="390">390</button><button data-z="790">790</button><button data-z="1190">1190</button></div>
+<label style="margin-top:12px" for="split">Разнос узлов <output id="pct">0%</output></label><input type="range" id="split" min="0" max="100" value="0">
+<div class="row" style="margin-top:6px"><button id="expand">Разнести</button><button id="collapse">Собрать</button></div>
+</section>
+<section><h2>Состав модели</h2><div id="parts"></div><div class="row"><button id="open">Без кожухов</button><button id="all">Все узлы</button></div></section>
+<section><h2 id="what">Габариты</h2><div id="pick"><span id="name">Вся сборка</span><br><strong id="size"></strong></div><small>Длина × ширина × высота, мм.<br>Щелчок по детали показывает размеры. Двойной щелчок приближает её.</small></section>
+<button class="strong" id="reset">Исходный вид</button>
+<p><small>Компоновочная модель. Электроника и покупные узлы упрощены. Для точных измерений используйте STEP.</small></p>
+</aside>
+<script id="cad" type="application/octet-stream"></script>
+<script>{{ASSET_LOADER}}</script><script>window.addEventListener('error',e=>{document.getElementById('load').textContent='Ошибка 3D. '+e.message});</script>
+<script>{{APP}}</script></body></html>
