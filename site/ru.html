@@ -17,11 +17,11 @@ label{display:flex;align-items:center;gap:8px}input{accent-color:#222}input[type
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="940">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="alternate" hreflang="en" href="/">
-<link rel="alternate" hreflang="ru" href="/ru.html">
-<link rel="alternate" hreflang="zh" href="/zh.html">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="ru" href="ru.html">
+<link rel="alternate" hreflang="zh" href="zh.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6'/%3E%3Ctext x='7' y='24' fill='white' font-size='22' font-family='Arial' font-weight='bold'%3ER%3C/text%3E%3C/svg%3E">
-<style>#load{z-index:5;background:#eee url('/preview.png') center center/contain no-repeat;width:100%;height:100%;display:flex;justify-content:center;align-items:flex-end;padding:12px;font-size:13px}
+<style>#load{z-index:5;background:#eee url('preview.png') center center/contain no-repeat;width:100%;height:100%;display:flex;justify-content:center;align-items:flex-end;padding:12px;font-size:13px}
 aside a{font-size:12px;color:#666}aside .lang{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
 aside .lang{flex-wrap:wrap;gap:8px}
 .lang-switch{display:flex;gap:10px;align-items:center}
@@ -32,7 +32,7 @@ aside .lang{flex-wrap:wrap;gap:8px}
 <div id="stage"><header><strong>Robonine</strong><span>R06 &nbsp; / &nbsp; 3D</span><h1>Alan</h1><small>2 × SO-ARM102 · 460 мм</small></header><div id="load">Загрузка сборки…</div>
 <div id="guide">Левая кнопка — вращение<br>Правая — перемещение<br>Колесо — масштаб</div>
 <span id="aim" hidden style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;text-shadow:0 0 3px #000;font-size:26px;pointer-events:none">+</span><nav><button data-v="iso" class="active">3D</button><button data-v="front">Спереди</button><button data-v="side">Сбоку</button><button data-v="top">Сверху</button><button data-v="back">Сзади</button></nav></div>
-<aside><div class="lang"><div class="lang-switch" role="navigation" aria-label="Язык"><a href="/" hreflang="en">English</a><span aria-current="page">Русский</span><a href="/zh.html" hreflang="zh">中文</a></div><span class="lang-links"><a href="/preview.png" target="_blank" rel="noopener">Превью</a><a href="/NOTICE.txt">Лицензии</a></span></div><section><h2>Задние профили</h2>
+<aside><div class="lang"><div class="lang-switch" role="navigation" aria-label="Язык"><a href="index.html" hreflang="en">English</a><span aria-current="page">Русский</span><a href="zh.html" hreflang="zh">中文</a></div><span class="lang-links"><a href="preview.png" target="_blank" rel="noopener">Превью</a><a href="NOTICE.txt">Лицензии</a></span></div><section><h2>Задние профили</h2>
 <small>20 × 20 мм · Т-паз 6 мм · оси через 156 мм</small>
 <div class="row" style="margin:10px 0 6px"><button id="angleRear">Вид сзади</button><button id="railsOnly">Отдельно</button></div>
 <button id="bothTrays" style="width:100%">Показать обе полки</button><label style="margin-top:10px"><input type="checkbox" id="TrayL">Левая полка<output id="TrayLHeight">920 мм</output></label>
@@ -59,7 +59,7 @@ aside .lang{flex-wrap:wrap;gap:8px}
 <script id="cad" type="application/octet-stream"></script>
 <script>
 window.alanAssets=Promise.all(Object.entries({"cad":"cad-0835583bcd547a.bin","rack-data":"rack-data-b1091f5534de7a.bin","kit-data":"kit-data-a62cfda847a4b4.bin"}).map(async ([id,path])=>{
- const r=await fetch('/'+path)
+ const r=await fetch(path)
  if(!r.ok)throw new Error('HTTP '+r.status)
  const stream=r.body.pipeThrough(new DecompressionStream('gzip'))
  document.getElementById(id).bytes=new Uint8Array(await new Response(stream).arrayBuffer())

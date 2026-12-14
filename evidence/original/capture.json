@@ -16,25 +16,21 @@
   "design": {
     "backgrounds": [
       {
-        "count": 30,
+        "count": 41,
         "value": "#ffffff"
       },
       {
         "count": 2,
         "value": "#1b1b1b"
-      },
-      {
-        "count": 1,
-        "value": "#eeeeee"
       }
     ],
     "font_sizes": [
       {
-        "count": 29,
+        "count": 40,
         "value": "14px"
       },
       {
-        "count": 11,
+        "count": 23,
         "value": "12px"
       },
       {
@@ -56,28 +52,28 @@
     ],
     "font_weights": [
       {
-        "count": 42,
+        "count": 65,
         "value": "400"
       },
       {
-        "count": 9,
+        "count": 10,
         "value": "700"
       },
       {
-        "count": 5,
+        "count": 4,
         "value": "600"
       }
     ],
     "fonts": [
       {
-        "count": 56,
+        "count": 79,
         "value": "\"Segoe UI\", Arial, sans-serif"
       }
     ],
     "max_widths": [],
     "radii": [
       {
-        "count": 24,
+        "count": 35,
         "value": "7px"
       },
       {
@@ -97,7 +93,7 @@
     ],
     "spacing": [
       {
-        "count": 62,
+        "count": 85,
         "value": "8px"
       },
       {
@@ -105,8 +101,16 @@
         "value": "10px"
       },
       {
-        "count": 21,
+        "count": 48,
+        "value": "3px"
+      },
+      {
+        "count": 43,
         "value": "6px"
+      },
+      {
+        "count": 26,
+        "value": "5px"
       },
       {
         "count": 10,
@@ -125,18 +129,6 @@
         "value": "19px"
       },
       {
-        "count": 5,
-        "value": "12px"
-      },
-      {
-        "count": 4,
-        "value": "5px"
-      },
-      {
-        "count": 4,
-        "value": "3px"
-      },
-      {
         "count": 2,
         "value": "4px"
       },
@@ -151,19 +143,31 @@
       {
         "count": 1,
         "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "11px"
       }
     ],
     "text_colors": [
+      {
+        "count": 32,
+        "value": "#181818"
+      },
       {
         "count": 22,
         "value": "#202020"
       },
       {
-        "count": 21,
-        "value": "#181818"
+        "count": 11,
+        "value": "#777777"
       },
       {
-        "count": 6,
+        "count": 7,
         "value": "#62625f"
       },
       {
@@ -282,7 +286,7 @@
           "y": 58
         },
         {
-          "h": 175,
+          "h": 194,
           "heading": "Arms",
           "pad": [
             0,
@@ -307,7 +311,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 253,
-          "y": 549
+          "y": 568
         },
         {
           "h": 169,
@@ -321,7 +325,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 253,
-          "y": 700
+          "y": 719
         },
         {
           "h": 235,
@@ -335,10 +339,10 @@
           "per_row": 3,
           "tag": "section",
           "w": 253,
-          "y": 888
+          "y": 907
         },
         {
-          "h": 85,
+          "h": 382,
           "heading": "Components",
           "pad": [
             0,
@@ -349,7 +353,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 253,
-          "y": 1142
+          "y": 1161
         },
         {
           "h": 151,
@@ -363,7 +367,7 @@
           "per_row": 1,
           "tag": "section",
           "w": 253,
-          "y": 1246
+          "y": 1562
         }
       ],
       "page_h": 900,
@@ -389,7 +393,7 @@
           ],
           "per_row": 1,
           "tag": "header",
-          "w": 142,
+          "w": 141,
           "y": 13
         },
         {
@@ -437,7 +441,7 @@
           "y": 50
         },
         {
-          "h": 175,
+          "h": 213,
           "heading": "Arms",
           "pad": [
             0,
@@ -462,7 +466,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 215,
-          "y": 560
+          "y": 599
         },
         {
           "h": 169,
@@ -476,7 +480,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 215,
-          "y": 711
+          "y": 749
         },
         {
           "h": 235,
@@ -490,10 +494,10 @@
           "per_row": 3,
           "tag": "section",
           "w": 215,
-          "y": 899
+          "y": 938
         },
         {
-          "h": 85,
+          "h": 382,
           "heading": "Components",
           "pad": [
             0,
@@ -504,7 +508,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 215,
-          "y": 1153
+          "y": 1192
         },
         {
           "h": 151,
@@ -518,7 +522,7 @@
           "per_row": 1,
           "tag": "section",
           "w": 215,
-          "y": 1257
+          "y": 1593
         }
       ],
       "page_h": 900,
@@ -564,7 +568,7 @@
         },
         {
           "background": "#ffffff",
-          "h": 1454,
+          "h": 1759,
           "heading": "Rear rails",
           "pad": [
             15,
@@ -592,7 +596,7 @@
           "y": 533
         },
         {
-          "h": 175,
+          "h": 194,
           "heading": "Arms",
           "pad": [
             0,
@@ -617,7 +621,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 610,
-          "y": 1024
+          "y": 1043
         },
         {
           "h": 150,
@@ -631,7 +635,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 610,
-          "y": 1155
+          "y": 1175
         },
         {
           "h": 235,
@@ -645,10 +649,10 @@
           "per_row": 3,
           "tag": "section",
           "w": 610,
-          "y": 1325
+          "y": 1344
         },
         {
-          "h": 96,
+          "h": 382,
           "heading": "Components",
           "pad": [
             0,
@@ -659,7 +663,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 610,
-          "y": 1579
+          "y": 1598
         },
         {
           "h": 131,
@@ -673,10 +677,10 @@
           "per_row": 1,
           "tag": "section",
           "w": 610,
-          "y": 1694
+          "y": 1999
         }
       ],
-      "page_h": 1940,
+      "page_h": 2245,
       "page_w": 650,
       "type": {
         "body": 14,
@@ -719,7 +723,7 @@
         },
         {
           "background": "#ffffff",
-          "h": 1493,
+          "h": 1798,
           "heading": "Rear rails",
           "pad": [
             15,
@@ -747,7 +751,7 @@
           "y": 533
         },
         {
-          "h": 175,
+          "h": 194,
           "heading": "Arms",
           "pad": [
             0,
@@ -772,7 +776,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 350,
-          "y": 1024
+          "y": 1043
         },
         {
           "h": 150,
@@ -786,7 +790,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 350,
-          "y": 1175
+          "y": 1194
         },
         {
           "h": 235,
@@ -800,10 +804,10 @@
           "per_row": 3,
           "tag": "section",
           "w": 350,
-          "y": 1344
+          "y": 1363
         },
         {
-          "h": 96,
+          "h": 382,
           "heading": "Components",
           "pad": [
             0,
@@ -814,7 +818,7 @@
           "per_row": 2,
           "tag": "section",
           "w": 350,
-          "y": 1598
+          "y": 1617
         },
         {
           "h": 131,
@@ -828,10 +832,10 @@
           "per_row": 1,
           "tag": "section",
           "w": 350,
-          "y": 1713
+          "y": 2018
         }
       ],
-      "page_h": 1979,
+      "page_h": 2284,
       "page_w": 390,
       "type": {
         "body": 14,
@@ -1156,7 +1160,7 @@
     },
     {
       "box": {
-        "h": 175,
+        "h": 194,
         "w": 253,
         "x": 1164,
         "y": 355
@@ -1194,6 +1198,7 @@
       "name": "",
       "placeholder": "",
       "tag": "select",
+      "text": "SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X Remove arm",
       "type": "select-one"
     },
     {
@@ -1210,6 +1215,7 @@
       "name": "",
       "placeholder": "",
       "tag": "select",
+      "text": "SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X Remove arm",
       "type": "select-one"
     },
     {
@@ -1245,7 +1251,7 @@
         "h": 131,
         "w": 253,
         "x": 1164,
-        "y": 549
+        "y": 568
       },
       "color": "#181818",
       "depth": 3,
@@ -1258,7 +1264,7 @@
         "h": 18,
         "w": 253,
         "x": 1164,
-        "y": 549
+        "y": 568
       },
       "color": "#181818",
       "depth": 4,
@@ -1272,7 +1278,7 @@
         "h": 34,
         "w": 124,
         "x": 1164,
-        "y": 581
+        "y": 600
       },
       "color": "#202020",
       "depth": 5,
@@ -1286,7 +1292,7 @@
         "h": 34,
         "w": 124,
         "x": 1294,
-        "y": 581
+        "y": 600
       },
       "color": "#202020",
       "depth": 5,
@@ -1299,7 +1305,7 @@
         "h": 169,
         "w": 253,
         "x": 1164,
-        "y": 700
+        "y": 719
       },
       "color": "#181818",
       "depth": 3,
@@ -1312,7 +1318,7 @@
         "h": 18,
         "w": 253,
         "x": 1164,
-        "y": 700
+        "y": 719
       },
       "color": "#181818",
       "depth": 4,
@@ -1326,7 +1332,7 @@
         "h": 34,
         "w": 124,
         "x": 1164,
-        "y": 732
+        "y": 751
       },
       "color": "#202020",
       "depth": 5,
@@ -1340,7 +1346,7 @@
         "h": 34,
         "w": 124,
         "x": 1294,
-        "y": 732
+        "y": 751
       },
       "color": "#202020",
       "depth": 5,
@@ -1354,7 +1360,7 @@
         "h": 34,
         "w": 124,
         "x": 1164,
-        "y": 772
+        "y": 791
       },
       "color": "#202020",
       "depth": 5,
@@ -1368,7 +1374,7 @@
         "h": 34,
         "w": 124,
         "x": 1294,
-        "y": 772
+        "y": 791
       },
       "color": "#202020",
       "depth": 5,
@@ -1381,7 +1387,7 @@
         "h": 235,
         "w": 253,
         "x": 1164,
-        "y": 888
+        "y": 907
       },
       "color": "#181818",
       "depth": 3,
@@ -1394,7 +1400,7 @@
         "h": 18,
         "w": 253,
         "x": 1164,
-        "y": 888
+        "y": 907
       },
       "color": "#181818",
       "depth": 4,
@@ -1408,7 +1414,7 @@
         "h": 17,
         "w": 253,
         "x": 1164,
-        "y": 946
+        "y": 965
       },
       "color": "#101010",
       "depth": 4,
@@ -1424,7 +1430,7 @@
         "h": 34,
         "w": 80,
         "x": 1164,
-        "y": 972
+        "y": 991
       },
       "color": "#202020",
       "depth": 5,
@@ -1438,7 +1444,7 @@
         "h": 34,
         "w": 80,
         "x": 1250,
-        "y": 972
+        "y": 991
       },
       "color": "#202020",
       "depth": 5,
@@ -1452,7 +1458,7 @@
         "h": 34,
         "w": 80,
         "x": 1337,
-        "y": 972
+        "y": 991
       },
       "color": "#202020",
       "depth": 5,
@@ -1466,7 +1472,7 @@
         "h": 17,
         "w": 253,
         "x": 1164,
-        "y": 1044
+        "y": 1063
       },
       "color": "#101010",
       "depth": 4,
@@ -1482,7 +1488,7 @@
         "h": 34,
         "w": 124,
         "x": 1164,
-        "y": 1070
+        "y": 1089
       },
       "color": "#202020",
       "depth": 5,
@@ -1496,7 +1502,7 @@
         "h": 34,
         "w": 124,
         "x": 1294,
-        "y": 1070
+        "y": 1089
       },
       "color": "#202020",
       "depth": 5,
@@ -1506,10 +1512,10 @@
     },
     {
       "box": {
-        "h": 85,
+        "h": 382,
         "w": 253,
         "x": 1164,
-        "y": 1142
+        "y": 1161
       },
       "color": "#181818",
       "depth": 3,
@@ -1522,7 +1528,7 @@
         "h": 18,
         "w": 253,
         "x": 1164,
-        "y": 1142
+        "y": 1161
       },
       "color": "#181818",
       "depth": 4,
@@ -1531,12 +1537,331 @@
       "text": "Components"
     },
     {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1198
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1193
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1224
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1219
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1250
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1245
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1276
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1271
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1302
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1297
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1328
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1323
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1354
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1349
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1380
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1375
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1406
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1401
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1432
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1427
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1458
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1453
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
       "background": "#ffffff",
       "box": {
         "h": 34,
         "w": 124,
         "x": 1164,
-        "y": 1174
+        "y": 1490
       },
       "color": "#202020",
       "depth": 5,
@@ -1550,7 +1875,7 @@
         "h": 34,
         "w": 124,
         "x": 1294,
-        "y": 1174
+        "y": 1490
       },
       "color": "#202020",
       "depth": 5,
@@ -1563,7 +1888,7 @@
         "h": 151,
         "w": 253,
         "x": 1164,
-        "y": 1246
+        "y": 1562
       },
       "color": "#181818",
       "depth": 3,
@@ -1576,7 +1901,7 @@
         "h": 18,
         "w": 253,
         "x": 1164,
-        "y": 1246
+        "y": 1562
       },
       "color": "#181818",
       "depth": 4,
@@ -1590,7 +1915,7 @@
         "h": 34,
         "w": 253,
         "x": 1164,
-        "y": 1416
+        "y": 1732
       },
       "color": "#ffffff",
       "depth": 3,
@@ -1603,7 +1928,7 @@
         "h": 58,
         "w": 253,
         "x": 1164,
-        "y": 1464
+        "y": 1780
       },
       "color": "#181818",
       "depth": 3,
@@ -1612,7 +1937,7 @@
       "text": "Layout model with simplified electronics and hardware. Use the STEP files for precise measurements."
     }
   ],
-  "own_browser": false,
+  "own_browser": true,
   "page": {
     "h": 900,
     "w": 1440
@@ -1620,8 +1945,8 @@
   "sign_in_page": false,
   "signed_in": false,
   "signed_in_site": null,
-  "text": "RobonineR06 / 3D Alan 2 × SO-ARM102 · 460 mm 3D error. Uncaught Error: Error creating WebGL context. Drag to orbit Right-drag to pan Scroll to zoom 3D Front Side Top Rear Русский Preview Licenses Rear rails 20 × 20 mm · 6 mm T-slot · 156 mm centres Rear view Isolate Show both shelves Left shelf 920 mm Right shelf 685 mm Arms Left Right Match left Next pair Carriage camera Camera view Mount 45° down · 360 mm above the mounts. Assumed vertical field of view 72°. Workspace Top of frame Base Overlap Both arms 460 mm between shoulder axes. Both arms face forward. Layout Mount height 790 mm 390 790 1190 Exploded view 0% Explode Assemble Components Hide covers Show all Dimensions Full assembly Length × width × height, mm. Select a part to measure it. Double-click to focus. Reset view Layout model with simplified electronics and hardware. Use the STEP files for precise measurements.",
-  "title": "Robonine Alan · 3D",
+  "text": "RobonineR06 / 3D Alan 2 × SO-ARM102 Drag to orbit Right-drag to pan Scroll to zoom 3D Front Side Top Rear Русский Preview Licenses Rear rails 20 × 20 mm · 6 mm T-slot · 156 mm centres Rear view Isolate Show both shelves Left shelf 920 mm Right shelf 685 mm Arms Left SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X Remove arm Right SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X Remove arm Match left Next pair Standard configuration · 460 mm centres. Carriage camera Camera view Mount 45° down · 360 mm above the mounts. Assumed vertical field of view 72°. Workspace Top of frame Base Overlap Both arms 460 mm between shoulder axes. Both arms face forward. Layout Mount height 790 mm 390 790 1190 Exploded view 0% Explode Assemble Components Left · SO-ARM102 Isolate Right · SO-ARM102 Isolate Carriage and mounts Isolate Lift and mast Isolate Mast covers Isolate Sensors and stop Isolate Body panels Isolate Frame and support Isolate Running gear Isolate Carriage camera Isolate Rear rails Isolate Hide covers Show all Dimensions Full assembly 668.7 × 652 × 1426 Length × width × height, mm. Select a part to measure it. Double-click to focus. Reset view Layout model with simplified electronics and hardware. Use the STEP files for precise measurements.",
+  "title": "Alan R06 · 13 components · Robonine",
   "url": "http://localhost:8081/",
   "viewport": {
     "h": 900,

@@ -1,56 +1,158 @@
 {
  "original-vs-rebuild-switcher-1440": {
-  "differing_pixels": 771453,
+  "differing_pixels": 36572,
   "changed_bounding_box": {
-   "height": 900,
-   "width": 1417,
-   "x": 0,
-   "y": 0
-  }
+   "height": 863,
+   "width": 253,
+   "x": 1164,
+   "y": 28
+  },
+  "stage_identical": true,
+  "sidebar_identical_shift3": false,
+  "best_shift": 3,
+  "sidebar_match_at_shift": 1.0,
+  "mismatch_rows": [],
+  "mismatch_row_count": 0
  },
  "original-vs-rebuild-switcher-830": {
-  "differing_pixels": 370029,
+  "differing_pixels": 45940,
   "changed_bounding_box": {
-   "height": 900,
-   "width": 818,
-   "x": 0,
-   "y": 0
-  }
+   "height": 880,
+   "width": 215,
+   "x": 603,
+   "y": 20
+  },
+  "stage_identical": true,
+  "sidebar_identical_shift3": false,
+  "best_shift": 25,
+  "sidebar_match_at_shift": 0.99995,
+  "mismatch_rows": [
+   60,
+   61,
+   62,
+   63,
+   64,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77
+  ],
+  "mismatch_row_count": 3
  },
  "original-vs-rebuild-switcher-650": {
-  "differing_pixels": 367877,
+  "differing_pixels": 113636,
   "changed_bounding_box": {
-   "height": 1940,
-   "width": 650,
-   "x": 0,
-   "y": 0
-  }
+   "height": 1713,
+   "width": 610,
+   "x": 20,
+   "y": 503
+  },
+  "stage_identical": true,
+  "sidebar_identical_shift3": null,
+  "best_shift": 3,
+  "sidebar_match_at_shift": 0.998259,
+  "mismatch_rows": [
+   500,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507,
+   508,
+   509,
+   510,
+   511
+  ],
+  "mismatch_row_count": 23
  },
  "original-vs-rebuild-switcher-390": {
-  "differing_pixels": 222548,
+  "differing_pixels": 86624,
   "changed_bounding_box": {
-   "height": 1979,
-   "width": 390,
-   "x": 0,
-   "y": 0
-  }
+   "height": 1752,
+   "width": 350,
+   "x": 20,
+   "y": 503
+  },
+  "stage_identical": true,
+  "sidebar_identical_shift3": null,
+  "best_shift": 3,
+  "sidebar_match_at_shift": 0.997129,
+  "mismatch_rows": [
+   500,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507,
+   508,
+   509,
+   510,
+   511
+  ],
+  "mismatch_row_count": 28
  },
  "ru-original-vs-ru-rebuild-switcher-1440": {
-  "differing_pixels": 785960,
+  "differing_pixels": 54449,
   "changed_bounding_box": {
-   "height": 900,
-   "width": 1417,
-   "x": 0,
-   "y": 0
-  }
+   "height": 872,
+   "width": 253,
+   "x": 1164,
+   "y": 28
+  },
+  "stage_identical": true,
+  "sidebar_identical_shift3": false,
+  "best_shift": 25,
+  "sidebar_match_at_shift": 0.99998,
+  "mismatch_rows": [
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71
+  ],
+  "mismatch_row_count": 3
  },
  "ru-original-vs-ru-rebuild-switcher-390": {
-  "differing_pixels": 230602,
+  "differing_pixels": 95624,
   "changed_bounding_box": {
-   "height": 1983,
-   "width": 390,
-   "x": 0,
-   "y": 0
-  }
- }
+   "height": 1771,
+   "width": 351,
+   "x": 19,
+   "y": 503
+  },
+  "stage_identical": true,
+  "sidebar_identical_shift3": null,
+  "best_shift": 3,
+  "sidebar_match_at_shift": 0.997314,
+  "mismatch_rows": [
+   500,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507,
+   508,
+   509,
+   510,
+   511
+  ],
+  "mismatch_row_count": 28
+ },
+ "audit_note": "First-pass English captures/walkthroughs (engine-launched Chrome without --enable-unsafe-swiftshader) were invalid: WebGL context creation failed and both sides showed the loading placeholder. All captures and walkthroughs were redone against a Chrome attached over CDP with software WebGL enabled. Final live-capture regression: 3D stage pixel-identical at every width; sidebar identical below the new switcher row up to a uniform shift (3px where the switcher fits on one line, 25px where it wraps) and at most 3 section-border rounding rows. Mobile mismatch rows are confined to the language row itself."
 }

@@ -1,12 +1,14 @@
 # Capture of http://localhost:8081/ru.html
 
-- Title: Robonine Alan · 3D
+- Title: Alan R06 · 13 узлов · Robonine
 - Page size at the first width: 1440×900 CSS px
+
+Captured in the person's own browser: this is the site as that browser shows it, signed in if it was, and the pictures and text may show their own account's data.
 
 ## Files
 
 - `screenshot-1440.png` — 1440×900 px screenshot
-- `screenshot-390.png` — 390×1998 px screenshot
+- `screenshot-390.png` — 390×2303 px screenshot
 - `capture.json` — design tokens, the layout at each width (`layouts`), layout outline (positions in CSS px), headings, links, forms, picture sizes and visible text
 
 Clean room: only what a visitor sees was kept. The page's HTML, CSS rules, scripts, requests and errors weren't read.
@@ -15,10 +17,10 @@ Clean room: only what a visitor sees was kept. The page's HTML, CSS rules, scrip
 
 - Fonts: `"Segoe UI", Arial, sans-serif`
 - Text sizes: `14px`, `12px`, `13px`, `16px`, `20px`, `38px`
-- Text colours: `#202020`, `#181818`, `#62625f`, `#666666`, `#ffffff`, `#61615d`
-- Backgrounds: `#ffffff`, `#1b1b1b`, `#eeeeee`
+- Text colours: `#181818`, `#202020`, `#777777`, `#62625f`, `#666666`, `#ffffff`
+- Backgrounds: `#ffffff`, `#1b1b1b`
 - Corner radii: `7px`, `6px`, `11px`
-- Spacing (padding, gaps, margins): `8px`, `10px`, `6px`, `7px`, `14px`, `18px`, `19px`, `12px`, `5px`, `3px`
+- Spacing (padding, gaps, margins): `8px`, `10px`, `3px`, `6px`, `5px`, `7px`, `14px`, `18px`, `19px`, `4px`
 - Content widths: 
 
 ## Layout at each width

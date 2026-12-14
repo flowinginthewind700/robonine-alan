@@ -1,5 +1,11 @@
 # Robonine Alan R06 — rebuilt source
 
+[![CI / Deploy to GitHub Pages](https://github.com/flowinginthewind700/robonine-alan/actions/workflows/deploy.yml/badge.svg)](https://github.com/flowinginthewind700/robonine-alan/actions/workflows/deploy.yml)
+
+**Live site (GitHub Pages):** <https://flowinginthewind700.github.io/robonine-alan/>
+· [Русский](https://flowinginthewind700.github.io/robonine-alan/ru.html)
+· [中文](https://flowinginthewind700.github.io/robonine-alan/zh.html)
+
 Code-level reproduction of the public site <https://robonine-alan.vercel.app/>
 (English `/`, Russian `/ru.html` and Chinese `/zh.html`): an interactive 3D
 configurator for the Robonine Alan R06 dual-arm mobile robot, built on
@@ -48,6 +54,26 @@ npm run serve     # http://localhost:8080/
 
 Any static file server works for `site/`; the `.bin` files must be served as
 plain bytes (they are gzip payloads the page decompresses itself).
+
+All page links and asset fetches are relative, so the built site works both at
+a domain root and under a subpath such as GitHub Pages'
+`/<repo>/`.
+
+## CI/CD
+
+`.github/workflows/deploy.yml` runs on every push to `main` (and on PRs, build
+only): `npm ci` → `node build.mjs` → sanity checks on the built pages →
+upload `site/` as the Pages artifact → deploy with `actions/deploy-pages`.
+The deployed site is therefore always rebuilt from `src/`, not served from the
+committed `site/` copy.
+
+## License
+
+The rebuilt source code is MIT (`LICENSE`). Third-party components and data
+keep their own licenses, recorded in `assets/NOTICE.txt`: Three.js (MIT),
+SO-101 geometry (Apache-2.0), YAM (MIT), PiPER-X (MIT). The CAD payloads are
+the layout model served by the original site; no manufacturer endorsement is
+implied.
 
 ## Provenance and verification
 

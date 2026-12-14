@@ -1,0 +1,289 @@
+{
+  "id": "ev_639856a0adf8be5b28e0b3a1a3bdce4530cd923c5b10bc1149cf68b8bae2fed0",
+  "subject": {
+    "kind": "website",
+    "name": "http://localhost:8081/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      830,
+      650,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 8,
+      "images": 0,
+      "links": 3,
+      "outline": 76
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 41,
+          "value": "#ffffff"
+        },
+        {
+          "count": 2,
+          "value": "#1b1b1b"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 40,
+          "value": "14px"
+        },
+        {
+          "count": 23,
+          "value": "12px"
+        },
+        {
+          "count": 7,
+          "value": "13px"
+        },
+        {
+          "count": 7,
+          "value": "16px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "38px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 65,
+          "value": "400"
+        },
+        {
+          "count": 10,
+          "value": "700"
+        },
+        {
+          "count": 4,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 79,
+          "value": "\"Segoe UI\", Arial, sans-serif"
+        }
+      ],
+      "max_widths": [],
+      "radii": [
+        {
+          "count": 35,
+          "value": "7px"
+        },
+        {
+          "count": 2,
+          "value": "6px"
+        },
+        {
+          "count": 1,
+          "value": "11px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.04) 0px 4px 12px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 85,
+          "value": "8px"
+        },
+        {
+          "count": 55,
+          "value": "10px"
+        },
+        {
+          "count": 48,
+          "value": "3px"
+        },
+        {
+          "count": 43,
+          "value": "6px"
+        },
+        {
+          "count": 26,
+          "value": "5px"
+        },
+        {
+          "count": 10,
+          "value": "7px"
+        },
+        {
+          "count": 9,
+          "value": "14px"
+        },
+        {
+          "count": 8,
+          "value": "18px"
+        },
+        {
+          "count": 7,
+          "value": "19px"
+        },
+        {
+          "count": 2,
+          "value": "4px"
+        },
+        {
+          "count": 2,
+          "value": "26px"
+        },
+        {
+          "count": 2,
+          "value": "23px"
+        },
+        {
+          "count": 1,
+          "value": "15px"
+        },
+        {
+          "count": 1,
+          "value": "12px"
+        },
+        {
+          "count": 1,
+          "value": "11px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 32,
+          "value": "#181818"
+        },
+        {
+          "count": 22,
+          "value": "#202020"
+        },
+        {
+          "count": 11,
+          "value": "#777777"
+        },
+        {
+          "count": 7,
+          "value": "#62625f"
+        },
+        {
+          "count": 3,
+          "value": "#666666"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff"
+        },
+        {
+          "count": 1,
+          "value": "#61615d"
+        },
+        {
+          "count": 1,
+          "value": "#575754"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/original",
+    "own_browser": true,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 900,
+        "sha256": "c60cdca5eeab1eccd32b40ec6825f38ba06a57ab7cbce7bda859072a90d17f26",
+        "width": 1440
+      },
+      {
+        "css_width": 830,
+        "cut": false,
+        "file": "screenshot-830.png",
+        "height": 900,
+        "sha256": "f865f444843e6095cbaf3287e090d39573fcd55e4ca44bbe5ee235161dd37a69",
+        "width": 830
+      },
+      {
+        "css_width": 650,
+        "cut": false,
+        "file": "screenshot-650.png",
+        "height": 2245,
+        "sha256": "f45f10004d475ff926eceee4e71d454b891943abed58d769ab5bf0d31dd41475",
+        "width": 650
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 2284,
+        "sha256": "b8eebc0fa19720cabb8f5cb32db6b2e20146e1c846819dd7ef9b0ed5250d2d70",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Alan R06 · 13 components · Robonine",
+    "url": "http://localhost:8081/"
+  },
+  "summary": "Captured http://localhost:8081/: 4 screenshot(s), 76 outline items, 8 headings, 0 images, 3 links, 0 forms → /Users/yongtaof/dev/GitHub/robonine-alan/evidence/original.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    },
+    {
+      "code": "own_browser",
+      "message": "Opened in a new tab of your own browser: pages show what that browser is signed in to, so screenshots and page text may show your own account's data."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://localhost:8081/"
+    },
+    {
+      "kind": "path",
+      "value": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/original"
+    }
+  ],
+  "links": []
+}

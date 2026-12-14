@@ -538,7 +538,7 @@
   ],
   "links": [
     {
-      "href": "http://localhost:8080/",
+      "href": "http://localhost:8080/index.html",
       "text": "English"
     },
     {
@@ -704,7 +704,7 @@
       "color": "#666666",
       "depth": 5,
       "font": "12px 400",
-      "href": "http://localhost:8080/",
+      "href": "http://localhost:8080/index.html",
       "tag": "a",
       "text": "English"
     },

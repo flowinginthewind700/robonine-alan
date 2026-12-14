@@ -69,3 +69,23 @@ attached the tools to a Chrome started with that flag via a loopback CDP
 endpoint (`--cdp-endpoint http://127.0.0.1:9222`), the supported attach path.
 Also note the evidence store is content-addressed: an identical re-run reuses
 the existing record (same evidence id, unchanged file mtime).
+
+## Audit correction (third pass)
+
+The first pass's English captures and walkthroughs were invalid: the
+engine-launched Chrome lacked `--enable-unsafe-swiftshader`, WebGL context
+creation failed, and both original and rebuild showed the loading placeholder
+(so their "identical" comparison was placeholder-vs-placeholder). The Russian
+retry and all second-pass tall walkthroughs were live and remain valid.
+
+All width captures (`original/`, `ru-original/`, `rebuild-switcher/`,
+`ru-rebuild-switcher/`, `zh-rebuild/`) were redone against the CDP-attached
+Chrome with software WebGL. Final live regression (`lang-regression.json`):
+the 3D stage is pixel-identical at every width; the sidebar matches below the
+new switcher row up to a uniform shift (3 px one-line header, 25 px where the
+switcher wraps) and at most 3 section-border rounding rows; mobile mismatch
+rows are confined to the language row itself.
+
+The third pass also made all page links and asset fetches relative (subpath
+hosting for GitHub Pages) and verified the Chinese page renders identically at
+the domain root and under `/robonine-alan/`.

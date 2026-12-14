@@ -26,7 +26,7 @@ const buildId = createHash('sha256').update(app).digest('hex').slice(0, 16);
 
 const assetLoader = `
 window.alanAssets=Promise.all(Object.entries(${JSON.stringify(ASSETS)}).map(async ([id,path])=>{
- const r=await fetch('/'+path)
+ const r=await fetch(path)
  if(!r.ok)throw new Error('HTTP '+r.status)
  const stream=r.body.pipeThrough(new DecompressionStream('gzip'))
  document.getElementById(id).bytes=new Uint8Array(await new Response(stream).arrayBuffer())
