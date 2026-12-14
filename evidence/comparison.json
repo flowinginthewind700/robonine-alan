@@ -290,5 +290,22 @@
   ],
   "live_zh_render_md5": "46be0bc49985d56a117fd7dbdbfbccbd",
   "identical_to_local_subpath_render": true
+ },
+ "qianlong_d01": {
+  "pages": [
+   "/d01/",
+   "/d01/ru.html",
+   "/d01/zh.html"
+  ],
+  "walkthrough_steps_ok": {
+   "original": 18,
+   "rebuild_zh": 18
+  },
+  "regression": "3D stage pixel-identical in all steps except the time-dependent drive animation; sidebar identical below the added language row at a uniform 38px shift (<=1 border-rounding row); mobile stage identical, sidebar 99.99% at +38px",
+  "robot_navigation": "d01 zh -> Alan zh -> d01 zh confirmed by step URLs",
+  "defects_fixed": [
+   "zh-CN language tag normalisation",
+   "Russian pair-button overflow (white-space: normal)"
+  ]
  }
 }

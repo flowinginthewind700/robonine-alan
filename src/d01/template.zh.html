@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>潜龙 D01 · 双臂移动机器人 V2</title>
+<style>{{STYLES}}</style>
+<main><section><canvas id="stage" aria-label="可拖动的潜龙三维模型"></canvas><header><small>LONG ROBOTICS</small><h1>潜龙 D01</h1><p>轮式双臂机器人 · 折叠演示 V2</p></header>
+<div class="float"><button id="photo">结构图</button><button id="spin">自动旋转</button></div>
+<div class="help">拖动旋转 · 右键平移<br>滚轮缩放 · 双击居中</div>
+<nav id="views"><button class="sel">立体</button><button>正面</button><button>侧面</button><button>俯视</button><button>背面</button></nav></section>
+<aside><div class="lang"><div class="lang-switch" role="navigation" aria-label="语言"><a href="index.html" hreflang="en">English</a><a href="ru.html" hreflang="ru">Русский</a><span aria-current="page">中文</span></div><a href="../zh.html">Alan R06 →</a></div><h2>模型控制<button id="reset">↺　复位</button></h2>
+<article><div class="pair" id="motion"><button id="fold">折叠</button><button id="rise">展开</button><button id="drive">行驶</button></div>
+<div class="pair" id="cut"><button class="sel">整机</button><button>腰部特写</button><button>移去近侧叉臂</button></div>
+<p id="caption">下叉臂内宽 180 mm，上连杆最宽 136 mm，单侧预留 22 mm。</p></article>
+<article><h3>整机姿态<small id="angle"></small></h3>
+<label for="lift">整机高度<output id="h"></output></label><input id="lift" type="range" min="1167" max="1660" step="1" value="1600">
+<label for="arm">双臂前伸<output id="a"></output></label><input id="arm" type="range" min="0" max="68" value="14">
+<div class="pair" id="poses"><button class="sel">待机</button><button>前伸</button><button>最低位</button></div></article>
+<article><h3>末端工具<small>TOOL</small></h3><div class="pair" id="tools"><button class="sel">五指手</button><button>平行夹爪</button></div></article>
+<article><h3>分解展示<small>PARTS</small></h3>
+<label for="explode">拆分程度<output id="e"></output></label><input type="range" min="0" max="100" value="0" id="explode">
+<div class="pair" id="assembly"><button class="sel">组装</button><button>完全拆分</button></div></article>
+<article><h3>部件可见性<button id="show" style="padding:0;font-size:12px;color:#777">全部显示</button></h3><div class="list" id="parts"></div></article>
+<footer>模型尺寸为造型设定。动作仅演示关节姿态，已检查腰部主要构件的几何让位，未验证驱动、承载或整机稳定性。</footer></aside></main>
+<dialog id="gallery"><img id="render" alt="潜龙 D01 折叠前后结构对比" src="{{RENDER_IMG}}"><button id="close">关闭 ×</button></dialog>
+<script>{{APP}}</script></html>

@@ -29,10 +29,14 @@ jobs:
       - name: Check built pages
         run: |
           test -f site/index.html && test -f site/ru.html && test -f site/zh.html
+          test -f site/d01/index.html && test -f site/d01/ru.html && test -f site/d01/zh.html
           grep -q 'lang-switch' site/index.html
           grep -q 'hreflang="zh"' site/index.html
           grep -q '中文' site/zh.html
           grep -q "fetch(path)" site/index.html
+          grep -q 'lang-switch' site/d01/zh.html
+          grep -q '潜龙' site/d01/zh.html
+          grep -q 'Qianlong' site/d01/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

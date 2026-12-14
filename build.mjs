@@ -61,3 +61,31 @@ for (const file of [...Object.values(ASSETS), 'preview.png', 'NOTICE.txt']) {
   copyFileSync(`assets/${file}`, `site/${file}`);
 }
 console.log('build id', buildId);
+
+// Qianlong D01: a second robot under /d01/, same single-file pattern.
+const d01 = await build({
+  entryPoints: ['src/d01/app.js'],
+  bundle: true,
+  format: 'iife',
+  minify: true,
+  target: 'es2022',
+  write: false,
+});
+const d01App = d01.outputFiles[0].text;
+const d01Fill = {
+  '{{STYLES}}': readFileSync('src/d01/styles.css', 'utf8').trim(),
+  '{{RENDER_IMG}}': 'd01-render.png',
+  '{{APP}}': d01App,
+};
+mkdirSync('site/d01', { recursive: true });
+for (const [template, output] of [
+  ['src/d01/template.html', 'site/d01/index.html'],
+  ['src/d01/template.ru.html', 'site/d01/ru.html'],
+  ['src/d01/template.zh.html', 'site/d01/zh.html'],
+]) {
+  let html = readFileSync(template, 'utf8');
+  for (const [token, value] of Object.entries(d01Fill)) html = html.replaceAll(token, () => value);
+  writeFileSync(output, html);
+  console.log(output, html.length, 'bytes');
+}
+copyFileSync('assets/d01-render.png', 'site/d01/d01-render.png');

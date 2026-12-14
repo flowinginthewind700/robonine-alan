@@ -1,0 +1,1403 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 2
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": [
+      {
+        "h": 1150,
+        "w": 1350
+      }
+    ]
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 5,
+        "value": "#242a30"
+      },
+      {
+        "count": 4,
+        "value": "#ffffff"
+      },
+      {
+        "count": 4,
+        "value": "#f3f3f1"
+      },
+      {
+        "count": 3,
+        "value": "#25292d"
+      },
+      {
+        "count": 2,
+        "value": "#ffffffee"
+      },
+      {
+        "count": 1,
+        "value": "#f9f9f7"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 25,
+        "value": "13px"
+      },
+      {
+        "count": 9,
+        "value": "12px"
+      },
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "15px"
+      },
+      {
+        "count": 4,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": "50.4px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 37,
+        "value": "400"
+      },
+      {
+        "count": 11,
+        "value": "600"
+      },
+      {
+        "count": 7,
+        "value": "700"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 48,
+        "value": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif"
+      },
+      {
+        "count": 7,
+        "value": "ui-monospace, Menlo, monospace"
+      }
+    ],
+    "max_widths": [],
+    "radii": [
+      {
+        "count": 22,
+        "value": "7px"
+      },
+      {
+        "count": 5,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.067) 0px 4px 20px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 36,
+        "value": "9px"
+      },
+      {
+        "count": 32,
+        "value": "12px"
+      },
+      {
+        "count": 30,
+        "value": "4px"
+      },
+      {
+        "count": 16,
+        "value": "16px"
+      },
+      {
+        "count": 14,
+        "value": "5px"
+      },
+      {
+        "count": 9,
+        "value": "1px"
+      },
+      {
+        "count": 7,
+        "value": "11px"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "6px"
+      },
+      {
+        "count": 2,
+        "value": "28px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "8px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "7px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 30,
+        "value": "#1c2227"
+      },
+      {
+        "count": 8,
+        "value": "#ffffff"
+      },
+      {
+        "count": 4,
+        "value": "#75797b"
+      },
+      {
+        "count": 4,
+        "value": "#666666"
+      },
+      {
+        "count": 3,
+        "value": "#a54611"
+      },
+      {
+        "count": 2,
+        "value": "#686d70"
+      },
+      {
+        "count": 2,
+        "value": "#777777"
+      },
+      {
+        "count": 1,
+        "value": "#8b410f"
+      },
+      {
+        "count": 1,
+        "value": "#53585b"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Qianlong D01"
+    },
+    {
+      "level": 2,
+      "text": "Model control ↺ Reset"
+    },
+    {
+      "level": 3,
+      "text": "Machine pose Link angle 110.1°"
+    },
+    {
+      "level": 3,
+      "text": "End tool TOOL"
+    },
+    {
+      "level": 3,
+      "text": "Exploded view PARTS"
+    },
+    {
+      "level": 3,
+      "text": "Part visibility Show all"
+    }
+  ],
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "h": 900,
+          "heading": "Qianlong D01",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 1440,
+          "y": 0
+        },
+        {
+          "h": 900,
+          "heading": "Qianlong D01",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1090,
+          "y": 0
+        },
+        {
+          "h": 111,
+          "heading": "Qianlong D01",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 293,
+          "y": 36
+        },
+        {
+          "background": "#ffffffee",
+          "h": 48,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 5,
+          "tag": "nav",
+          "w": 266,
+          "y": 825
+        },
+        {
+          "background": "#ffffff",
+          "h": 900,
+          "heading": "Model control ↺ Reset",
+          "pad": [
+            28,
+            24,
+            28,
+            24
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 350,
+          "y": 0
+        },
+        {
+          "h": 203,
+          "pad": [
+            16,
+            0,
+            16,
+            0
+          ],
+          "per_row": 3,
+          "tag": "article",
+          "w": 301,
+          "y": 102
+        },
+        {
+          "h": 230,
+          "heading": "Machine pose Link angle 110.1°",
+          "pad": [
+            16,
+            0,
+            16,
+            0
+          ],
+          "per_row": 3,
+          "tag": "article",
+          "w": 301,
+          "y": 305
+        },
+        {
+          "h": 114,
+          "heading": "End tool TOOL",
+          "pad": [
+            16,
+            0,
+            16,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 301,
+          "y": 535
+        },
+        {
+          "h": 172,
+          "heading": "Exploded view PARTS",
+          "pad": [
+            16,
+            0,
+            16,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 301,
+          "y": 649
+        },
+        {
+          "h": 224,
+          "heading": "Part visibility Show all",
+          "pad": [
+            16,
+            0,
+            16,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 301,
+          "y": 821
+        },
+        {
+          "h": 102,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 301,
+          "y": 1045
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 13,
+        "h1": 50,
+        "h2": 20,
+        "h3": 15
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "h": 1626,
+          "heading": "Qianlong D01",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "main",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "h": 513,
+          "heading": "Qianlong D01",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "h": 57,
+          "heading": "Qianlong D01",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 134,
+          "y": 12
+        },
+        {
+          "background": "#ffffffee",
+          "h": 41,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 4,
+          "tag": "nav",
+          "w": 227,
+          "y": 462
+        },
+        {
+          "background": "#ffffff",
+          "h": 1113,
+          "heading": "Model control ↺ Reset",
+          "pad": [
+            12,
+            18,
+            40,
+            18
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 390,
+          "y": 513
+        },
+        {
+          "h": 193,
+          "pad": [
+            12,
+            0,
+            12,
+            0
+          ],
+          "per_row": 3,
+          "tag": "article",
+          "w": 353,
+          "y": 599
+        },
+        {
+          "h": 218,
+          "heading": "Machine pose Link angle 110.1°",
+          "pad": [
+            12,
+            0,
+            12,
+            0
+          ],
+          "per_row": 3,
+          "tag": "article",
+          "w": 353,
+          "y": 792
+        },
+        {
+          "h": 102,
+          "heading": "End tool TOOL",
+          "pad": [
+            12,
+            0,
+            12,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 353,
+          "y": 1010
+        },
+        {
+          "h": 160,
+          "heading": "Exploded view PARTS",
+          "pad": [
+            12,
+            0,
+            12,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 353,
+          "y": 1112
+        },
+        {
+          "h": 212,
+          "heading": "Part visibility Show all",
+          "pad": [
+            12,
+            0,
+            12,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 353,
+          "y": 1272
+        },
+        {
+          "h": 102,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 353,
+          "y": 1484
+        }
+      ],
+      "page_h": 1626,
+      "page_w": 390,
+      "type": {
+        "body": 13,
+        "h1": 23,
+        "h2": 20,
+        "h3": 15
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://localhost:8080/d01/ru.html",
+      "text": "Русский"
+    },
+    {
+      "href": "http://localhost:8080/d01/zh.html",
+      "text": "中文"
+    },
+    {
+      "href": "http://localhost:8080/index.html",
+      "text": "Alan R06 →"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 900,
+        "w": 1440,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#1c2227",
+      "depth": 2,
+      "display": "grid",
+      "font": "14px 400",
+      "grid": "1090px 350px",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 900,
+        "w": 1090,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#1c2227",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 111,
+        "w": 293,
+        "x": 44,
+        "y": 36
+      },
+      "color": "#1c2227",
+      "depth": 4,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 55,
+        "w": 293,
+        "x": 44,
+        "y": 68
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "50.4px 700",
+      "tag": "h1",
+      "text": "Qianlong D01"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 293,
+        "x": 44,
+        "y": 129
+      },
+      "color": "#686d70",
+      "depth": 5,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Wheeled dual-arm robot · folding demo V2"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 84,
+        "x": 856,
+        "y": 41
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Structure"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 102,
+        "x": 940,
+        "y": 41
+      },
+      "color": "#8b410f",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Auto-rotate"
+    },
+    {
+      "background": "#ffffffee",
+      "box": {
+        "h": 48,
+        "w": 266,
+        "x": 412,
+        "y": 825
+      },
+      "color": "#1c2227",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "background": "#242a30",
+      "box": {
+        "h": 38,
+        "w": 42,
+        "x": 417,
+        "y": 830
+      },
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "3D"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 58,
+        "x": 459,
+        "y": 830
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Front"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 52,
+        "x": 517,
+        "y": 830
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Side"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 49,
+        "x": 570,
+        "y": 830
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Top"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 54,
+        "x": 619,
+        "y": 830
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Rear"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 900,
+        "w": 350,
+        "x": 1090,
+        "y": 0
+      },
+      "color": "#1c2227",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 139,
+        "x": 1115,
+        "y": 28
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "14px 400",
+      "role": "navigation",
+      "tag": "div",
+      "text": "English Русский 中文"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 47,
+        "x": 1173,
+        "y": 30
+      },
+      "color": "#666666",
+      "depth": 6,
+      "font": "12px 400",
+      "href": "http://localhost:8080/d01/ru.html",
+      "tag": "a",
+      "text": "Русский"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 24,
+        "x": 1230,
+        "y": 30
+      },
+      "color": "#666666",
+      "depth": 6,
+      "font": "12px 400",
+      "href": "http://localhost:8080/d01/zh.html",
+      "tag": "a",
+      "text": "中文"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 67,
+        "x": 1349,
+        "y": 30
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "12px 400",
+      "href": "http://localhost:8080/index.html",
+      "tag": "a",
+      "text": "Alan R06 →"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 301,
+        "x": 1115,
+        "y": 66
+      },
+      "color": "#1c2227",
+      "depth": 4,
+      "font": "20px 700",
+      "tag": "h2",
+      "text": "Model control ↺ Reset"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 71,
+        "x": 1345,
+        "y": 66
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "↺ Reset"
+    },
+    {
+      "box": {
+        "h": 203,
+        "w": 301,
+        "x": 1115,
+        "y": 102
+      },
+      "color": "#1c2227",
+      "depth": 4,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "article"
+    },
+    {
+      "background": "#25292d",
+      "box": {
+        "h": 43,
+        "w": 96,
+        "x": 1115,
+        "y": 118
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "15px 600",
+      "tag": "button",
+      "text": "Fold"
+    },
+    {
+      "background": "#25292d",
+      "box": {
+        "h": 43,
+        "w": 96,
+        "x": 1218,
+        "y": 118
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "15px 600",
+      "tag": "button",
+      "text": "Unfold"
+    },
+    {
+      "background": "#25292d",
+      "box": {
+        "h": 43,
+        "w": 96,
+        "x": 1320,
+        "y": 118
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "15px 600",
+      "tag": "button",
+      "text": "Drive"
+    },
+    {
+      "background": "#242a30",
+      "box": {
+        "h": 54,
+        "w": 95,
+        "x": 1119,
+        "y": 177
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Full machine"
+    },
+    {
+      "box": {
+        "h": 54,
+        "w": 95,
+        "x": 1218,
+        "y": 177
+      },
+      "color": "#1c2227",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Waist close-up"
+    },
+    {
+      "box": {
+        "h": 54,
+        "w": 95,
+        "x": 1317,
+        "y": 177
+      },
+      "color": "#1c2227",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Remove near fork"
+    },
+    {
+      "box": {
+        "h": 42,
+        "w": 301,
+        "x": 1115,
+        "y": 246
+      },
+      "color": "#53585b",
+      "depth": 5,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Lower fork inner width 180 mm; upper link max width 136 mm; 22 mm clearance per side."
+    },
+    {
+      "box": {
+        "h": 230,
+        "w": 301,
+        "x": 1115,
+        "y": 305
+      },
+      "color": "#1c2227",
+      "depth": 4,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 301,
+        "x": 1115,
+        "y": 321
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "15px 700",
+      "tag": "h3",
+      "text": "Machine pose Link angle 110.1°"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 12,
+        "w": 301,
+        "x": 1115,
+        "y": 390
+      },
+      "color": "#101010",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 12,
+        "w": 301,
+        "x": 1115,
+        "y": 448
+      },
+      "color": "#101010",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "background": "#242a30",
+      "box": {
+        "h": 36,
+        "w": 95,
+        "x": 1119,
+        "y": 478
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Standby"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 95,
+        "x": 1218,
+        "y": 478
+      },
+      "color": "#1c2227",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Reach"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 95,
+        "x": 1317,
+        "y": 478
+      },
+      "color": "#1c2227",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Lowest"
+    },
+    {
+      "box": {
+        "h": 114,
+        "w": 301,
+        "x": 1115,
+        "y": 535
+      },
+      "color": "#1c2227",
+      "depth": 4,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 301,
+        "x": 1115,
+        "y": 551
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "15px 700",
+      "tag": "h3",
+      "text": "End tool TOOL"
+    },
+    {
+      "background": "#242a30",
+      "box": {
+        "h": 36,
+        "w": 145,
+        "x": 1119,
+        "y": 592
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Five-finger hand"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 145,
+        "x": 1268,
+        "y": 592
+      },
+      "color": "#1c2227",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Parallel gripper"
+    },
+    {
+      "box": {
+        "h": 172,
+        "w": 301,
+        "x": 1115,
+        "y": 649
+      },
+      "color": "#1c2227",
+      "depth": 4,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 301,
+        "x": 1115,
+        "y": 665
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "15px 700",
+      "tag": "h3",
+      "text": "Exploded view PARTS"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 12,
+        "w": 301,
+        "x": 1115,
+        "y": 734
+      },
+      "color": "#101010",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "background": "#242a30",
+      "box": {
+        "h": 36,
+        "w": 145,
+        "x": 1119,
+        "y": 764
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Assembled"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 145,
+        "x": 1268,
+        "y": 764
+      },
+      "color": "#1c2227",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Fully exploded"
+    },
+    {
+      "box": {
+        "h": 224,
+        "w": 301,
+        "x": 1115,
+        "y": 821
+      },
+      "color": "#1c2227",
+      "depth": 4,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 301,
+        "x": 1115,
+        "y": 837
+      },
+      "color": "#1c2227",
+      "depth": 5,
+      "font": "15px 700",
+      "tag": "h3",
+      "text": "Part visibility Show all"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 48,
+        "x": 1368,
+        "y": 839
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 700",
+      "tag": "button",
+      "text": "Show all"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1115,
+        "y": 874
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1269,
+        "y": 874
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1115,
+        "y": 908
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1269,
+        "y": 908
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1115,
+        "y": 942
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1269,
+        "y": 942
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1115,
+        "y": 976
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1269,
+        "y": 976
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1115,
+        "y": 1010
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "box": {
+        "h": 102,
+        "w": 301,
+        "x": 1115,
+        "y": 1045
+      },
+      "color": "#686d70",
+      "depth": 4,
+      "display": "block",
+      "font": "12px 400",
+      "tag": "footer"
+    }
+  ],
+  "own_browser": true,
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "LONG ROBOTICS Qianlong D01 Wheeled dual-arm robot · folding demo V2 Structure Auto-rotate Drag to orbit · right-drag to pan Scroll to zoom · double-click to centre 3D Front Side Top Rear English Русский 中文 Alan R06 → Model control ↺ Reset Fold Unfold Drive Full machine Waist close-up Remove near fork Lower fork inner width 180 mm; upper link max width 136 mm; 22 mm clearance per side. Machine pose Link angle 110.1° Overall height 1600 mm Arm reach 21% Standby Reach Lowest End tool TOOL Five-finger hand Parallel gripper Exploded view PARTS Explode amount 0% Assembled Fully exploded Part visibility Show all Wheels Chassis shell Lower fork Upper link Chest & neck Vision head Left arm Right arm Hollow pins Dimensions are styling values. Motions only demonstrate joint poses; geometric clearance of the main waist members was checked, but drive, load capacity and overall stability were not verified.",
+  "title": "Qianlong D01 · Dual-Arm Mobile Robot V2",
+  "url": "http://localhost:8080/d01/index.html",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

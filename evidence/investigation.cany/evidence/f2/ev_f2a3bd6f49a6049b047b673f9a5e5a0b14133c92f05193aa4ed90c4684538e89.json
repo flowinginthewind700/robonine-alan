@@ -1,0 +1,299 @@
+{
+  "id": "ev_f2a3bd6f49a6049b047b673f9a5e5a0b14133c92f05193aa4ed90c4684538e89",
+  "subject": {
+    "kind": "website",
+    "name": "http://localhost:8080/d01/ru.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 6,
+      "images": 1,
+      "links": 3,
+      "outline": 57
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 5,
+          "value": "#242a30"
+        },
+        {
+          "count": 4,
+          "value": "#ffffff"
+        },
+        {
+          "count": 4,
+          "value": "#f3f3f1"
+        },
+        {
+          "count": 3,
+          "value": "#25292d"
+        },
+        {
+          "count": 2,
+          "value": "#ffffffee"
+        },
+        {
+          "count": 1,
+          "value": "#f9f9f7"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 25,
+          "value": "13px"
+        },
+        {
+          "count": 9,
+          "value": "12px"
+        },
+        {
+          "count": 8,
+          "value": "14px"
+        },
+        {
+          "count": 7,
+          "value": "15px"
+        },
+        {
+          "count": 4,
+          "value": "11px"
+        },
+        {
+          "count": 1,
+          "value": "50.4px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 37,
+          "value": "400"
+        },
+        {
+          "count": 11,
+          "value": "600"
+        },
+        {
+          "count": 7,
+          "value": "700"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 48,
+          "value": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif"
+        },
+        {
+          "count": 7,
+          "value": "ui-monospace, Menlo, monospace"
+        }
+      ],
+      "max_widths": [],
+      "radii": [
+        {
+          "count": 22,
+          "value": "7px"
+        },
+        {
+          "count": 5,
+          "value": "10px"
+        },
+        {
+          "count": 2,
+          "value": "12px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 2,
+          "value": "rgba(0, 0, 0, 0.067) 0px 4px 20px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 36,
+          "value": "9px"
+        },
+        {
+          "count": 32,
+          "value": "12px"
+        },
+        {
+          "count": 30,
+          "value": "4px"
+        },
+        {
+          "count": 16,
+          "value": "16px"
+        },
+        {
+          "count": 14,
+          "value": "5px"
+        },
+        {
+          "count": 9,
+          "value": "1px"
+        },
+        {
+          "count": 7,
+          "value": "11px"
+        },
+        {
+          "count": 6,
+          "value": "14px"
+        },
+        {
+          "count": 2,
+          "value": "6px"
+        },
+        {
+          "count": 2,
+          "value": "28px"
+        },
+        {
+          "count": 2,
+          "value": "24px"
+        },
+        {
+          "count": 2,
+          "value": "8px"
+        },
+        {
+          "count": 2,
+          "value": "10px"
+        },
+        {
+          "count": 2,
+          "value": "7px"
+        },
+        {
+          "count": 1,
+          "value": "18px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 30,
+          "value": "#1c2227"
+        },
+        {
+          "count": 8,
+          "value": "#ffffff"
+        },
+        {
+          "count": 4,
+          "value": "#75797b"
+        },
+        {
+          "count": 4,
+          "value": "#666666"
+        },
+        {
+          "count": 3,
+          "value": "#a54611"
+        },
+        {
+          "count": 2,
+          "value": "#686d70"
+        },
+        {
+          "count": 2,
+          "value": "#777777"
+        },
+        {
+          "count": 1,
+          "value": "#8b410f"
+        },
+        {
+          "count": 1,
+          "value": "#53585b"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/d01-ru",
+    "own_browser": true,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 900,
+        "sha256": "a4451b257926c5fd8a25ae741970c161f5251108935590a9c18e967da863e52a",
+        "width": 1440
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 1626,
+        "sha256": "8589582f2e7e053ef4fdc6b4d12803f2fa739231342e9bec27ac719313e397b0",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Цяньлун D01 · двурукий мобильный робот V2",
+    "url": "http://localhost:8080/d01/ru.html"
+  },
+  "summary": "Captured http://localhost:8080/d01/ru.html: 2 screenshot(s), 57 outline items, 6 headings, 1 images, 3 links, 0 forms → /Users/yongtaof/dev/GitHub/robonine-alan/evidence/d01-ru.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    },
+    {
+      "code": "own_browser",
+      "message": "Opened in a new tab of your own browser: pages show what that browser is signed in to, so screenshots and page text may show your own account's data."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://localhost:8080/d01/ru.html"
+    },
+    {
+      "kind": "path",
+      "value": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/d01-ru"
+    }
+  ],
+  "links": []
+}

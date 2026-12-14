@@ -1,0 +1,65 @@
+{
+  "id": "ev_ee07e546a28e98c198e6f7513af53949a8b9a20b5deaa529d9c9b999af4aadeb",
+  "subject": {
+    "kind": "website",
+    "name": "http://localhost:8083/"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://localhost:8083/",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.108",
+    "dialogs": [],
+    "facts": {
+      "elements": 93,
+      "forms": 0,
+      "height": 900,
+      "images": 1,
+      "lang": "zh-CN",
+      "links": 0,
+      "ready": "complete",
+      "title": "潜龙 D01 · 双臂移动机器人 V2",
+      "url": "http://localhost:8083/",
+      "width": 1440
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "own_browser": true,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "潜龙 D01 · 双臂移动机器人 V2",
+    "url": "http://localhost:8083/"
+  },
+  "summary": "Opened http://localhost:8083/ in your browser: \"潜龙 D01 · 双臂移动机器人 V2\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "own_browser",
+      "message": "Opened in a new tab of your own browser: pages show what that browser is signed in to, so screenshots and page text may show your own account's data."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://localhost:8083/"
+    }
+  ],
+  "links": []
+}

@@ -6,6 +6,11 @@
 · [Русский](https://flowinginthewind700.github.io/robonine-alan/ru.html)
 · [中文](https://flowinginthewind700.github.io/robonine-alan/zh.html)
 
+**Second robot — Qianlong D01 (潜龙 D01):**
+<https://flowinginthewind700.github.io/robonine-alan/d01/>
+· [Русский](https://flowinginthewind700.github.io/robonine-alan/d01/ru.html)
+· [中文](https://flowinginthewind700.github.io/robonine-alan/d01/zh.html)
+
 Code-level reproduction of the public site <https://robonine-alan.vercel.app/>
 (English `/`, Russian `/ru.html` and Chinese `/zh.html`): an interactive 3D
 configurator for the Robonine Alan R06 dual-arm mobile robot, built on
@@ -28,6 +33,9 @@ gunzipped in the browser with `DecompressionStream`:
 - `src/main.js` — the app logic, reconstructed as readable ES-module source
   (viewer, exploded view, mount height, part visibility/isolation, picking and
   measurement, workspace reach samples, arm-kit swapping, rear-rack UI).
+- `src/d01/` — the Qianlong D01 folding viewer: a procedural raw-WebGL renderer
+  extracted from the delivered page (`reference/qianlong-d01-v2.html`), with
+  trilingual strings, fold/unfold/drive demos, section views and end-tool swap.
 - `src/strings.js` — the English/Russian/Chinese UI strings (the original
   shipped two bundles differing only in these strings; here one source serves
   all three locales).
@@ -35,12 +43,12 @@ gunzipped in the browser with `DecompressionStream`:
   (en, ru, zh).
 - `src/data/samples.json`, `src/data/kit-index.json` — the inline data blocks.
 - `assets/` — the runtime payloads, `preview.png`, and `NOTICE.txt` exactly as
-  served by the site.
+  served by the site, plus `d01-render.png` (the D01 structure diagram).
 - `build.mjs` — bundles `src/` with esbuild and inlines everything back into
   single-file pages, reproducing the original artifact structure.
 - `site/` — the built pages (committed, ready to serve statically).
 - `reference/` — the original delivered `index.html` / `ru.html`, kept byte-for-byte
-  for provenance and comparison.
+  for provenance and comparison, and the original D01 page.
 - `evidence/` — craft-anything captures of the live site and of the rebuild
   (screenshots, design tokens, layout, pixel comparison).
 

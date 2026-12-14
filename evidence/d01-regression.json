@@ -1,0 +1,92 @@
+{
+ "load": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 1.0
+ },
+ "fold": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.999993
+ },
+ "folded": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.999987
+ },
+ "rise": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.993808
+ },
+ "risen": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.999997
+ },
+ "drive": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.993643
+ },
+ "driving": {
+  "stage_identical": false,
+  "best_shift": 38,
+  "sidebar_match": 0.999544
+ },
+ "stopdrive": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 1.0
+ },
+ "explode": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.999998
+ },
+ "front": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.999998
+ },
+ "gripper": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.999998
+ },
+ "waist": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.999998
+ },
+ "removefork": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.999998
+ },
+ "lowest": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.999996
+ },
+ "photo": {
+  "stage_identical": true,
+  "best_shift": 0,
+  "sidebar_match": 0.893315
+ },
+ "close": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 0.99997
+ },
+ "reset": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 1.0
+ },
+ "settled": {
+  "stage_identical": true,
+  "best_shift": 38,
+  "sidebar_match": 1.0
+ }
+}

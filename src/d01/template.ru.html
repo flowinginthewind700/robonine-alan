@@ -1,0 +1,22 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Цяньлун D01 · двурукий мобильный робот V2</title>
+<style>{{STYLES}}</style>
+<main><section><canvas id="stage" aria-label="Перетаскиваемая 3D-модель робота Цяньлун"></canvas><header><small>LONG ROBOTICS</small><h1>Цяньлун D01</h1><p>Колёсный двурукий робот · демо складывания V2</p></header>
+<div class="float"><button id="photo">Схема</button><button id="spin">Автовращение</button></div>
+<div class="help">ЛКМ — вращение · ПКМ — перенос<br>Колесо — масштаб · двойной клик — центр</div>
+<nav id="views"><button class="sel">3D</button><button>Спереди</button><button>Сбоку</button><button>Сверху</button><button>Сзади</button></nav></section>
+<aside><div class="lang"><div class="lang-switch" role="navigation" aria-label="Язык"><a href="index.html" hreflang="en">English</a><span aria-current="page">Русский</span><a href="zh.html" hreflang="zh">中文</a></div><a href="../ru.html">Alan R06 →</a></div><h2>Управление моделью<button id="reset">↺ Сброс</button></h2>
+<article><div class="pair" id="motion"><button id="fold">Сложить</button><button id="rise">Разложить</button><button id="drive">Езда</button></div>
+<div class="pair" id="cut"><button class="sel">Вся машина</button><button>Крупно талия</button><button>Убрать ближнюю вилку</button></div>
+<p id="caption">Внутренняя ширина нижней вилки 180 мм, верхнее звено до 136 мм, зазор 22 мм с каждой стороны.</p></article>
+<article><h3>Поза машины<small id="angle"></small></h3>
+<label for="lift">Общая высота<output id="h"></output></label><input id="lift" type="range" min="1167" max="1660" step="1" value="1600">
+<label for="arm">Вылет рук<output id="a"></output></label><input id="arm" type="range" min="0" max="68" value="14">
+<div class="pair" id="poses"><button class="sel">Ожидание</button><button>Вылет</button><button>Нижняя</button></div></article>
+<article><h3>Инструмент<small>TOOL</small></h3><div class="pair" id="tools"><button class="sel">Пятипалая кисть</button><button>Параллельный захват</button></div></article>
+<article><h3>Разнесение<small>PARTS</small></h3>
+<label for="explode">Степень разнесения<output id="e"></output></label><input type="range" min="0" max="100" value="0" id="explode">
+<div class="pair" id="assembly"><button class="sel">Собрано</button><button>Полностью разнесено</button></div></article>
+<article><h3>Видимость узлов<button id="show" style="padding:0;font-size:12px;color:#777">Показать все</button></h3><div class="list" id="parts"></div></article>
+<footer>Размеры — заданные значения формы. Движения лишь демонстрируют позы суставов; геометрические зазоры основных узлов талии проверены, привод, нагрузка и устойчивость не проверялись.</footer></aside></main>
+<dialog id="gallery"><img id="render" alt="Цяньлун D01: структура до и после складывания" src="{{RENDER_IMG}}"><button id="close">Закрыть ×</button></dialog>
+<script>{{APP}}</script></html>

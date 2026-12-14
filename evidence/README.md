@@ -90,6 +90,25 @@ The third pass also made all page links and asset fetches relative (subpath
 hosting for GitHub Pages) and verified the Chinese page renders identically at
 the domain root and under `/robonine-alan/`.
 
+## Qianlong D01 (fourth pass)
+
+The D01 page (`reference/qianlong-d01-v2.html`, a self-contained raw-WebGL
+viewer) was extracted into `src/d01/` and rebuilt trilingually under `/d01/`.
+
+- `d01-original/`, `d01-zh/`, `d01-en/`, `d01-ru/` — captures at 1440/390 px.
+- `walkthrough-d01-original-walk/`, `walkthrough-d01-zh-walk/` — the same
+  18-step script (fold, unfold, drive, explode, views, gripper, section modes,
+  poses, structure dialog, reset) at 1440x2000; 18/18 ok on both sides.
+  `d01-regression.json`: the 3D stage is pixel-identical in every step except
+  the time-dependent drive animation; the sidebar matches at a uniform 38 px
+  shift (the added language row) with at most one border-rounding row. Mobile:
+  stage identical, sidebar 99.99% at +38 px.
+- `walkthrough-d01-robot-nav/` — cross-navigation D01 zh -> Alan zh -> D01 zh,
+  confirmed by step URLs.
+- Two defects found and fixed during verification: the `zh-CN` language tag
+  needed normalising for the string pick, and long Russian pair-button labels
+  needed `white-space: normal` to avoid overflowing the sidebar.
+
 ## GitHub Pages live verification
 
 `pages-live-zh.png` is a headless-Chrome render of

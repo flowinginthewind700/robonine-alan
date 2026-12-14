@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qianlong D01 · Dual-Arm Mobile Robot V2</title>
+<style>{{STYLES}}</style>
+<main><section><canvas id="stage" aria-label="Draggable 3D model of the Qianlong robot"></canvas><header><small>LONG ROBOTICS</small><h1>Qianlong D01</h1><p>Wheeled dual-arm robot · folding demo V2</p></header>
+<div class="float"><button id="photo">Structure</button><button id="spin">Auto-rotate</button></div>
+<div class="help">Drag to orbit · right-drag to pan<br>Scroll to zoom · double-click to centre</div>
+<nav id="views"><button class="sel">3D</button><button>Front</button><button>Side</button><button>Top</button><button>Rear</button></nav></section>
+<aside><div class="lang"><div class="lang-switch" role="navigation" aria-label="Language"><span aria-current="page">English</span><a href="ru.html" hreflang="ru">Русский</a><a href="zh.html" hreflang="zh">中文</a></div><a href="../index.html">Alan R06 →</a></div><h2>Model control<button id="reset">↺ Reset</button></h2>
+<article><div class="pair" id="motion"><button id="fold">Fold</button><button id="rise">Unfold</button><button id="drive">Drive</button></div>
+<div class="pair" id="cut"><button class="sel">Full machine</button><button>Waist close-up</button><button>Remove near fork</button></div>
+<p id="caption">Lower fork inner width 180 mm; upper link max width 136 mm; 22 mm clearance per side.</p></article>
+<article><h3>Machine pose<small id="angle"></small></h3>
+<label for="lift">Overall height<output id="h"></output></label><input id="lift" type="range" min="1167" max="1660" step="1" value="1600">
+<label for="arm">Arm reach<output id="a"></output></label><input id="arm" type="range" min="0" max="68" value="14">
+<div class="pair" id="poses"><button class="sel">Standby</button><button>Reach</button><button>Lowest</button></div></article>
+<article><h3>End tool<small>TOOL</small></h3><div class="pair" id="tools"><button class="sel">Five-finger hand</button><button>Parallel gripper</button></div></article>
+<article><h3>Exploded view<small>PARTS</small></h3>
+<label for="explode">Explode amount<output id="e"></output></label><input type="range" min="0" max="100" value="0" id="explode">
+<div class="pair" id="assembly"><button class="sel">Assembled</button><button>Fully exploded</button></div></article>
+<article><h3>Part visibility<button id="show" style="padding:0;font-size:12px;color:#777">Show all</button></h3><div class="list" id="parts"></div></article>
+<footer>Dimensions are styling values. Motions only demonstrate joint poses; geometric clearance of the main waist members was checked, but drive, load capacity and overall stability were not verified.</footer></aside></main>
+<dialog id="gallery"><img id="render" alt="Qianlong D01 structure before and after folding" src="{{RENDER_IMG}}"><button id="close">Close ×</button></dialog>
+<script>{{APP}}</script></html>
