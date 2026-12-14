@@ -306,6 +306,15 @@
   "defects_fixed": [
    "zh-CN language tag normalisation",
    "Russian pair-button overflow (white-space: normal)"
-  ]
+  ],
+  "github_pages_live": {
+   "urls": [
+    "https://flowinginthewind700.github.io/robonine-alan/d01/",
+    "https://flowinginthewind700.github.io/robonine-alan/d01/ru.html",
+    "https://flowinginthewind700.github.io/robonine-alan/d01/zh.html"
+   ],
+   "workflow_run": 49240245919,
+   "live_zh_render_identical_to_local": true
+  }
  }
 }
