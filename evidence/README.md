@@ -134,3 +134,6 @@ overlap. Verified against a rate-limited local mirror (~1.2 MB/s):
 successful CI/CD deployment (run 49235705727). It is pixel-identical (same
 MD5) to the verified local render under the `/robonine-alan/` subpath. All
 pages and runtime assets return 200 with the exact expected byte sizes.
+- Live: on the deployed site over a ~160 KB/s link the bar tracked 3% → 95%
+  and the scene appeared at 90.7 s with the correct title
+  (`alan-live-loaded.png`); all payloads return 200 with exact byte sizes.

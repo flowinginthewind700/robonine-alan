@@ -326,6 +326,12 @@
    "zh_mid": "\u6b63\u5728\u4e0b\u8f7d 3D \u88c5\u914d\u2026 40%"
   },
   "regression": "stage pixel-identical 14/14 steps and at 1440/830; mobile stage identical, sidebar matches at 3px language-row shift",
-  "speedup": "CAD parse overlaps kit download; CAD fetch priority high, kit low"
+  "speedup": "CAD parse overlaps kit download; CAD fetch priority high, kit low",
+  "live_verification": {
+   "workflow_run": 49244179105,
+   "live_progress_observed": "3% @2s -> 95% @82s -> scene visible @90.7s on a ~160 KB/s link; title 'Alan R06 \u00b7 13 components \u00b7 Robonine'",
+   "live_loaded_screenshot": "alan-live-loaded.png",
+   "assets_http_200_exact_sizes": true
+  }
  }
 }
