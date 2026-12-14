@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Robonine Alan · 3D</title>
+<style>{{STYLES}}</style><meta name="description" content="探索 Robonine 双臂移动机器人 Alan R06:更换机械臂、调节升降高度,查看 3D 装配。">
+<meta property="og:title" content="Robonine Alan R06 · 3D">
+<meta property="og:image" content="https://robonine-alan.vercel.app/preview.png">
+<meta property="og:image:alt" content="Alan R06 机器人带仪器搁板的前后视图">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="940">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="/">
+<link rel="alternate" hreflang="ru" href="/ru.html">
+<link rel="alternate" hreflang="zh" href="/zh.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6'/%3E%3Ctext x='7' y='24' fill='white' font-size='22' font-family='Arial' font-weight='bold'%3ER%3C/text%3E%3C/svg%3E">
+<style>{{STYLES_EXTRA}}</style><meta name="alan-build" content="{{BUILD_ID}}"></head><body>
+<div id="stage"><header><strong>Robonine</strong><span>R06 &nbsp; / &nbsp; 3D</span><h1>Alan</h1><small>2 × SO-ARM102 · 460 mm</small></header><div id="load">正在加载 3D 装配…</div>
+<div id="guide">拖动旋转<br>右键拖动平移<br>滚轮缩放</div>
+<span id="aim" hidden style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;text-shadow:0 0 3px #000;font-size:26px;pointer-events:none">+</span><nav><button data-v="iso" class="active">3D</button><button data-v="front">前视</button><button data-v="side">侧视</button><button data-v="top">顶视</button><button data-v="back">后视</button></nav></div>
+<aside><div class="lang"><div class="lang-switch" role="navigation" aria-label="语言"><a href="/" hreflang="en">English</a><a href="/ru.html" hreflang="ru">Русский</a><span aria-current="page">中文</span></div><span class="lang-links"><a href="/preview.png" target="_blank" rel="noopener">预览</a><a href="/NOTICE.txt">许可</a></span></div><section><h2>后部型材</h2>
+<small>20 × 20 mm · 6 mm T 型槽 · 中心距 156 mm</small>
+<div class="row" style="margin:10px 0 6px"><button id="angleRear">后视图</button><button id="railsOnly">单独显示</button></div>
+<button id="bothTrays" style="width:100%">显示两块搁板</button><label style="margin-top:10px"><input type="checkbox" id="TrayL">左搁板<output id="TrayLHeight">920 mm</output></label>
+<input type="range" aria-label="搁板高度 L" min="400" max="1280" value="920" step="5" id="TrayLZ"><label style="margin-top:10px"><input type="checkbox" id="TrayR">右搁板<output id="TrayRHeight">685 mm</output></label>
+<input type="range" aria-label="搁板高度 R" min="400" max="1280" value="685" step="5" id="TrayRZ"></section><script id="rack-data" type="application/octet-stream"></script><section><h2>机械臂</h2>
+<style>{{STYLES_KIT}}</style>
+<label>左<select id="kitL"></select></label><label style="margin:7px 0">右<select id="kitR"></select></label>
+<div class="row"><button id="pairKit">与左侧一致</button><button id="nextKit">下一对</button></div><small id="kitStatus"></small></section><section><h2>滑台相机</h2><div class="row" style="margin-bottom:8px"><button id="eye">相机视角</button><button id="bracket">支架</button></div>
+<small>下倾 45° · 高于安装面 360 mm。假设垂直视场角 72°。</small></section><section><h2>工作空间</h2>
+<div class="row"><button id="frame">框架顶部</button><button id="mobile">底盘</button></div>
+<div class="row" style="margin:6px 0"><button id="single">重叠区</button><button id="paired">双臂</button></div>
+<small id="info">两肩轴相距 460 mm,双臂朝前。</small>
+<script id="samples" type="application/json">{{SAMPLES}}</script></section><script id="kit-index" type="application/json">{{KIT_INDEX}}</script><script id="kit-data" type="application/octet-stream"></script><section><h2>布局</h2>
+<label for="lift">安装高度 <output id="height">790 mm</output></label><input type="range" id="lift" min="390" max="1190" step="5" value="790">
+<div class="row" style="margin-top:6px"><button data-z="390">390</button><button data-z="790">790</button><button data-z="1190">1190</button></div>
+<label style="margin-top:12px" for="split">爆炸视图 <output id="pct">0%</output></label><input type="range" id="split" min="0" max="100" value="0">
+<div class="row" style="margin-top:6px"><button id="expand">展开</button><button id="collapse">收拢</button></div>
+</section>
+<section><h2>部件</h2><div id="parts"></div><div class="row"><button id="open">隐藏外罩</button><button id="all">全部显示</button></div></section>
+<section><h2 id="what">尺寸</h2><div id="pick"><span id="name">完整装配</span><br><strong id="size"></strong></div><small>长 × 宽 × 高,mm。<br>点击部件测量,双击聚焦。</small></section>
+<button class="strong" id="reset">重置视图</button>
+<p><small>布局模型,电子与硬件已简化。精确尺寸请使用 STEP 文件。</small></p>
+</aside>
+<script id="cad" type="application/octet-stream"></script>
+<script>{{ASSET_LOADER}}</script><script>window.addEventListener('error',e=>{document.getElementById('load').textContent='3D 错误。'+e.message});</script>
+<script>{{APP}}</script></body></html>

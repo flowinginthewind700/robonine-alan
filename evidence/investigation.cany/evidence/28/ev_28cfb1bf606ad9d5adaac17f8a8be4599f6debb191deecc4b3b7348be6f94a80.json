@@ -1,0 +1,81 @@
+{
+  "id": "ev_28cfb1bf606ad9d5adaac17f8a8be4599f6debb191deecc4b3b7348be6f94a80",
+  "subject": {
+    "kind": "website",
+    "name": "http://localhost:8080/ru.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://localhost:8080/ru.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.108",
+    "dialogs": [],
+    "facts": {
+      "elements": 127,
+      "forms": 0,
+      "height": 900,
+      "images": 0,
+      "lang": "ru",
+      "links": 4,
+      "ready": "complete",
+      "title": "Robonine Alan · 3D",
+      "url": "http://localhost:8080/ru.html",
+      "width": 1440
+    },
+    "health": {
+      "errors": [
+        {
+          "kind": "console",
+          "text": "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrent",
+          "url": ""
+        },
+        {
+          "kind": "console",
+          "text": "THREE.WebGLRenderer: Error creating WebGL context.",
+          "url": ""
+        },
+        {
+          "kind": "script",
+          "text": "Error: Error creating WebGL context.",
+          "url": "http://localhost:8080/ru.html"
+        }
+      ],
+      "failed_requests": []
+    },
+    "own_browser": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Robonine Alan · 3D",
+    "url": "http://localhost:8080/ru.html"
+  },
+  "summary": "Opened http://localhost:8080/ru.html: \"Robonine Alan · 3D\". While loading: 3 error(s), 0 failed request(s).",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://localhost:8080/ru.html"
+    }
+  ],
+  "links": []
+}

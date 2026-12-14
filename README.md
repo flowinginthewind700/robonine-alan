@@ -1,8 +1,10 @@
 # Robonine Alan R06 — rebuilt source
 
 Code-level reproduction of the public site <https://robonine-alan.vercel.app/>
-(English `/` and Russian `/ru.html`): an interactive 3D configurator for the
-Robonine Alan R06 dual-arm mobile robot, built on Three.js r180.
+(English `/`, Russian `/ru.html` and Chinese `/zh.html`): an interactive 3D
+configurator for the Robonine Alan R06 dual-arm mobile robot, built on
+Three.js r180. Every page carries a language switcher (English / Русский /
+中文) at the top of the sidebar.
 
 The original site ships as one self-contained HTML file per locale: inline CSS,
 inline JSON data, and an esbuild-minified IIFE bundle (Three.js + GLTFLoader +
@@ -20,9 +22,11 @@ gunzipped in the browser with `DecompressionStream`:
 - `src/main.js` — the app logic, reconstructed as readable ES-module source
   (viewer, exploded view, mount height, part visibility/isolation, picking and
   measurement, workspace reach samples, arm-kit swapping, rear-rack UI).
-- `src/strings.js` — the English/Russian UI strings (the original shipped two
-  bundles differing only in these strings; here one source serves both).
-- `src/styles*.css`, `src/template*.html` — page styles and markup per locale.
+- `src/strings.js` — the English/Russian/Chinese UI strings (the original
+  shipped two bundles differing only in these strings; here one source serves
+  all three locales).
+- `src/styles*.css`, `src/template*.html` — page styles and markup per locale
+  (en, ru, zh).
 - `src/data/samples.json`, `src/data/kit-index.json` — the inline data blocks.
 - `assets/` — the runtime payloads, `preview.png`, and `NOTICE.txt` exactly as
   served by the site.

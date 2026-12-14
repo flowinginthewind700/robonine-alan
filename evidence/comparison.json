@@ -142,5 +142,139 @@
    "layout_similarity": 1.0,
    "perceptual_similarity": 1.0
   }
+ },
+ "language_switcher_verification": {
+  "note": "After adding the zh locale and the three-language switcher. Walkthroughs re-run at 1440x2000 so every sidebar control is inside the viewport (the engine's walkthrough clicks without scrolling).",
+  "switcher_navigation": {
+   "en_to_zh": "/zh.html",
+   "zh_to_ru": "/ru.html",
+   "ru_to_en": "/",
+   "all_steps_ok": true
+  },
+  "zh_walkthrough": {
+   "steps_ok": 14,
+   "states_change": true,
+   "dynamic_strings_checked": [
+    "kitStatus so101",
+    "part labels",
+    "isolate buttons",
+    "layout labels"
+   ]
+  },
+  "en_ru_regression_per_step": {
+   "en-load": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-explode": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-front": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-workspace": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-base": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-camera": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-mount": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-lift1190": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-rails": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-trays": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-kitso": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-kitnext": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-reset": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "en-settled": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-load": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-explode": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-front": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-workspace": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-base": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-camera": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-mount": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-lift1190": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-rails": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-trays": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-kitso": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-kitnext": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-reset": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   },
+   "ru-settled": {
+    "stage_identical": true,
+    "sidebar_identical_shift3": false
+   }
+  },
+  "regression_summary": "3D stage pixel-identical in all 28 en/ru step pairs; sidebar identical below the new switcher row up to a uniform 3px downward shift and one 1px section-border rounding row."
  }
 }

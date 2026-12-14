@@ -1,0 +1,65 @@
+{
+  "id": "ev_94d3deaed3a815c0ba59e0386abfa2047d957bd94d99ffc72876be1c2835ffcd",
+  "subject": {
+    "kind": "website",
+    "name": "http://localhost:8080/zh.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://localhost:8080/zh.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.108",
+    "dialogs": [],
+    "facts": {
+      "elements": 178,
+      "forms": 0,
+      "height": 900,
+      "images": 0,
+      "lang": "zh",
+      "links": 4,
+      "ready": "complete",
+      "title": "Alan R06 · 13 个部件 · Robonine",
+      "url": "http://localhost:8080/zh.html",
+      "width": 1440
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "own_browser": true,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Alan R06 · 13 个部件 · Robonine",
+    "url": "http://localhost:8080/zh.html"
+  },
+  "summary": "Opened http://localhost:8080/zh.html in your browser: \"Alan R06 · 13 个部件 · Robonine\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "own_browser",
+      "message": "Opened in a new tab of your own browser: pages show what that browser is signed in to, so screenshots and page text may show your own account's data."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://localhost:8080/zh.html"
+    }
+  ],
+  "links": []
+}

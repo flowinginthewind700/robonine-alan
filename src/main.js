@@ -28,7 +28,8 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { STRINGS } from './strings.js';
 
-const T = STRINGS[document.documentElement.lang === 'ru' ? 'ru' : 'en'];
+const pageLang = document.documentElement.lang;
+const T = STRINGS[pageLang === 'ru' ? 'ru' : pageLang === 'zh' ? 'zh' : 'en'];
 const byId = (id) => document.getElementById(id);
 const vec3 = (...args) => new Vector3(...args);
 

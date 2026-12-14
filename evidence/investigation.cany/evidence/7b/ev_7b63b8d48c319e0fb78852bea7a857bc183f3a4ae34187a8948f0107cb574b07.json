@@ -1,0 +1,61 @@
+{
+  "id": "ev_7b63b8d48c319e0fb78852bea7a857bc183f3a4ae34187a8948f0107cb574b07",
+  "subject": {
+    "kind": "website",
+    "name": "http://localhost:8080/ru.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://localhost:8080/ru.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.108",
+    "dialogs": [],
+    "facts": {
+      "forms": 0,
+      "height": 900,
+      "images": 0,
+      "lang": "ru",
+      "links": 4,
+      "ready": "complete",
+      "title": "Alan R06 · 13 узлов · Robonine",
+      "url": "http://localhost:8080/ru.html",
+      "width": 1440
+    },
+    "health": null,
+    "own_browser": true,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Alan R06 · 13 узлов · Robonine",
+    "url": "http://localhost:8080/ru.html"
+  },
+  "summary": "Opened http://localhost:8080/ru.html in your browser: \"Alan R06 · 13 узлов · Robonine\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "own_browser",
+      "message": "Opened in a new tab of your own browser: pages show what that browser is signed in to, so screenshots and page text may show your own account's data."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://localhost:8080/ru.html"
+    }
+  ],
+  "links": []
+}

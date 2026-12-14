@@ -1,0 +1,1677 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 1,
+      "navigation": 2
+    },
+    "lang": "zh",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": []
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 41,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "#1b1b1b"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 41,
+        "value": "14px"
+      },
+      {
+        "count": 24,
+        "value": "12px"
+      },
+      {
+        "count": 7,
+        "value": "13px"
+      },
+      {
+        "count": 7,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 66,
+        "value": "400"
+      },
+      {
+        "count": 10,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "600"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 81,
+        "value": "\"Segoe UI\", Arial, sans-serif"
+      }
+    ],
+    "max_widths": [],
+    "radii": [
+      {
+        "count": 35,
+        "value": "7px"
+      },
+      {
+        "count": 2,
+        "value": "6px"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.04) 0px 4px 12px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 87,
+        "value": "8px"
+      },
+      {
+        "count": 59,
+        "value": "10px"
+      },
+      {
+        "count": 48,
+        "value": "3px"
+      },
+      {
+        "count": 43,
+        "value": "6px"
+      },
+      {
+        "count": 26,
+        "value": "5px"
+      },
+      {
+        "count": 10,
+        "value": "7px"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "18px"
+      },
+      {
+        "count": 7,
+        "value": "19px"
+      },
+      {
+        "count": 2,
+        "value": "4px"
+      },
+      {
+        "count": 2,
+        "value": "26px"
+      },
+      {
+        "count": 2,
+        "value": "23px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 33,
+        "value": "#181818"
+      },
+      {
+        "count": 22,
+        "value": "#202020"
+      },
+      {
+        "count": 11,
+        "value": "#777777"
+      },
+      {
+        "count": 7,
+        "value": "#62625f"
+      },
+      {
+        "count": 4,
+        "value": "#666666"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#61615d"
+      },
+      {
+        "count": 1,
+        "value": "#575754"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Alan"
+    },
+    {
+      "level": 2,
+      "text": "后部型材"
+    },
+    {
+      "level": 2,
+      "text": "机械臂"
+    },
+    {
+      "level": 2,
+      "text": "滑台相机"
+    },
+    {
+      "level": 2,
+      "text": "工作空间"
+    },
+    {
+      "level": 2,
+      "text": "布局"
+    },
+    {
+      "level": 2,
+      "text": "部件"
+    },
+    {
+      "level": 2,
+      "text": "尺寸"
+    }
+  ],
+  "lang": "zh",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "h": 103,
+          "heading": "Alan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 160,
+          "y": 27
+        },
+        {
+          "background": "#ffffff",
+          "gap": 4,
+          "h": 46,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 4,
+          "tag": "nav",
+          "w": 249,
+          "y": 826
+        },
+        {
+          "background": "#ffffff",
+          "h": 900,
+          "heading": "后部型材",
+          "pad": [
+            26,
+            23,
+            26,
+            23
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 300,
+          "y": 0
+        },
+        {
+          "h": 290,
+          "heading": "后部型材",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 64
+        },
+        {
+          "h": 202,
+          "heading": "机械臂",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 373
+        },
+        {
+          "h": 139,
+          "heading": "滑台相机",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 594
+        },
+        {
+          "h": 162,
+          "heading": "工作空间",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 753
+        },
+        {
+          "h": 251,
+          "heading": "布局",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 253,
+          "y": 934
+        },
+        {
+          "h": 423,
+          "heading": "部件",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 1204
+        },
+        {
+          "h": 135,
+          "heading": "尺寸",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 253,
+          "y": 1646
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 14,
+        "h1": 38,
+        "h2": 16,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "h": 42,
+          "heading": "Alan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 122,
+          "y": 8
+        },
+        {
+          "background": "#ffffff",
+          "gap": 4,
+          "h": 45,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 199,
+          "y": 430
+        },
+        {
+          "background": "#ffffff",
+          "h": 1870,
+          "heading": "后部型材",
+          "pad": [
+            15,
+            20,
+            15,
+            20
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 390,
+          "y": 486
+        },
+        {
+          "h": 290,
+          "heading": "后部型材",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 539
+        },
+        {
+          "h": 202,
+          "heading": "机械臂",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 848
+        },
+        {
+          "h": 120,
+          "heading": "滑台相机",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 1069
+        },
+        {
+          "h": 162,
+          "heading": "工作空间",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 1209
+        },
+        {
+          "h": 251,
+          "heading": "布局",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 350,
+          "y": 1390
+        },
+        {
+          "h": 423,
+          "heading": "部件",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 1660
+        },
+        {
+          "h": 135,
+          "heading": "尺寸",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 350,
+          "y": 2102
+        }
+      ],
+      "page_h": 2356,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 20,
+        "h2": 16,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://localhost:8080/",
+      "text": "English"
+    },
+    {
+      "href": "http://localhost:8080/ru.html",
+      "text": "Русский"
+    },
+    {
+      "href": "http://localhost:8080/preview.png",
+      "text": "预览"
+    },
+    {
+      "href": "http://localhost:8080/NOTICE.txt",
+      "text": "许可"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 103,
+        "w": 160,
+        "x": 32,
+        "y": 27
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 160,
+        "x": 32,
+        "y": 65
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "38px 700",
+      "tag": "h1",
+      "text": "Alan"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 46,
+        "w": 249,
+        "x": 446,
+        "y": 826
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "background": "#1b1b1b",
+      "box": {
+        "h": 34,
+        "w": 37,
+        "x": 452,
+        "y": 832
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "3D"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 46,
+        "x": 492,
+        "y": 832
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "前视"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 46,
+        "x": 542,
+        "y": 832
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "侧视"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 46,
+        "x": 592,
+        "y": 832
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "顶视"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 46,
+        "x": 642,
+        "y": 832
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "后视"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 900,
+        "w": 300,
+        "x": 1140,
+        "y": 0
+      },
+      "color": "#181818",
+      "depth": 2,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 132,
+        "x": 1164,
+        "y": 26
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "14px 400",
+      "role": "navigation",
+      "tag": "div",
+      "text": "English Русский 中文"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 39,
+        "x": 1164,
+        "y": 29
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "12px 400",
+      "href": "http://localhost:8080/",
+      "tag": "a",
+      "text": "English"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 45,
+        "x": 1213,
+        "y": 29
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "12px 400",
+      "href": "http://localhost:8080/ru.html",
+      "tag": "a",
+      "text": "Русский"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 24,
+        "x": 1359,
+        "y": 28
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "12px 400",
+      "href": "http://localhost:8080/preview.png",
+      "tag": "a",
+      "text": "预览"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 24,
+        "x": 1393,
+        "y": 28
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "12px 400",
+      "href": "http://localhost:8080/NOTICE.txt",
+      "tag": "a",
+      "text": "许可"
+    },
+    {
+      "box": {
+        "h": 290,
+        "w": 253,
+        "x": 1164,
+        "y": 64
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 253,
+        "x": 1164,
+        "y": 64
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "后部型材"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1164,
+        "y": 129
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "后视图"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1294,
+        "y": 129
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 253,
+        "x": 1164,
+        "y": 173
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "显示两块搁板"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 224
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 253
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 286
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 315
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "box": {
+        "h": 202,
+        "w": 253,
+        "x": 1164,
+        "y": 373
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 253,
+        "x": 1164,
+        "y": 373
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "机械臂"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 231,
+        "x": 1186,
+        "y": 409
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "14px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X 移除机械臂",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 231,
+        "x": 1186,
+        "y": 450
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "14px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X 移除机械臂",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1164,
+        "y": 491
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "与左侧一致"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1294,
+        "y": 491
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "下一对"
+    },
+    {
+      "box": {
+        "h": 139,
+        "w": 253,
+        "x": 1164,
+        "y": 594
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 253,
+        "x": 1164,
+        "y": 594
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "滑台相机"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1164,
+        "y": 630
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "相机视角"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1294,
+        "y": 630
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "支架"
+    },
+    {
+      "box": {
+        "h": 162,
+        "w": 253,
+        "x": 1164,
+        "y": 753
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 253,
+        "x": 1164,
+        "y": 753
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "工作空间"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1164,
+        "y": 789
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "框架顶部"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1294,
+        "y": 789
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "底盘"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1164,
+        "y": 833
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "重叠区"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1294,
+        "y": 833
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "双臂"
+    },
+    {
+      "box": {
+        "h": 251,
+        "w": 253,
+        "x": 1164,
+        "y": 934
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 253,
+        "x": 1164,
+        "y": 934
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "布局"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 1000
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 80,
+        "x": 1164,
+        "y": 1026
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "390"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 80,
+        "x": 1250,
+        "y": 1026
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "790"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 80,
+        "x": 1337,
+        "y": 1026
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "1190"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 1102
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1164,
+        "y": 1128
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "展开"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1294,
+        "y": 1128
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "收拢"
+    },
+    {
+      "box": {
+        "h": 423,
+        "w": 253,
+        "x": 1164,
+        "y": 1204
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 253,
+        "x": 1164,
+        "y": 1204
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "部件"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1246
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1240
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1275
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1269
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1304
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1298
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1333
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1327
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1362
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1356
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1391
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1385
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1420
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1414
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1449
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1443
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1478
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1472
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1507
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1501
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1536
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 29,
+        "w": 54,
+        "x": 1363,
+        "y": 1530
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "单独显示"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1164,
+        "y": 1570
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "隐藏外罩"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 124,
+        "x": 1294,
+        "y": 1570
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "全部显示"
+    },
+    {
+      "box": {
+        "h": 135,
+        "w": 253,
+        "x": 1164,
+        "y": 1646
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 253,
+        "x": 1164,
+        "y": 1646
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "尺寸"
+    },
+    {
+      "background": "#1b1b1b",
+      "box": {
+        "h": 38,
+        "w": 253,
+        "x": 1164,
+        "y": 1800
+      },
+      "color": "#ffffff",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "重置视图"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 253,
+        "x": 1164,
+        "y": 1852
+      },
+      "color": "#181818",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "布局模型,电子与硬件已简化。精确尺寸请使用 STEP 文件。"
+    }
+  ],
+  "own_browser": true,
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "RobonineR06 / 3D Alan 2 × SO-ARM102 拖动旋转 右键拖动平移 滚轮缩放 3D 前视 侧视 顶视 后视 English Русский 中文 预览 许可 后部型材 20 × 20 mm · 6 mm T 型槽 · 中心距 156 mm 后视图 单独显示 显示两块搁板 左搁板 920 mm 右搁板 685 mm 机械臂 左 SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X 移除机械臂 右 SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X 移除机械臂 与左侧一致 下一对 标准配置 · 中心距 460 mm。 滑台相机 相机视角 支架 下倾 45° · 高于安装面 360 mm。假设垂直视场角 72°。 工作空间 框架顶部 底盘 重叠区 双臂 两肩轴相距 460 mm,双臂朝前。 布局 安装高度 790 mm 390 790 1190 爆炸视图 0% 展开 收拢 部件 左 · SO-ARM102 单独显示 右 · SO-ARM102 单独显示 滑台与安装座 单独显示 升降与立柱 单独显示 立柱外罩 单独显示 传感器与限位 单独显示 车身面板 单独显示 车架与支撑 单独显示 行走机构 单独显示 滑台相机 单独显示 后部型材 单独显示 隐藏外罩 全部显示 尺寸 完整装配 668.7 × 652 × 1426 长 × 宽 × 高,mm。 点击部件测量,双击聚焦。 重置视图 布局模型,电子与硬件已简化。精确尺寸请使用 STEP 文件。",
+  "title": "Alan R06 · 13 个部件 · Robonine",
+  "url": "http://localhost:8080/zh.html",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

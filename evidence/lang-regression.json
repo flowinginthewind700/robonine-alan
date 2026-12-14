@@ -1,0 +1,56 @@
+{
+ "original-vs-rebuild-switcher-1440": {
+  "differing_pixels": 771453,
+  "changed_bounding_box": {
+   "height": 900,
+   "width": 1417,
+   "x": 0,
+   "y": 0
+  }
+ },
+ "original-vs-rebuild-switcher-830": {
+  "differing_pixels": 370029,
+  "changed_bounding_box": {
+   "height": 900,
+   "width": 818,
+   "x": 0,
+   "y": 0
+  }
+ },
+ "original-vs-rebuild-switcher-650": {
+  "differing_pixels": 367877,
+  "changed_bounding_box": {
+   "height": 1940,
+   "width": 650,
+   "x": 0,
+   "y": 0
+  }
+ },
+ "original-vs-rebuild-switcher-390": {
+  "differing_pixels": 222548,
+  "changed_bounding_box": {
+   "height": 1979,
+   "width": 390,
+   "x": 0,
+   "y": 0
+  }
+ },
+ "ru-original-vs-ru-rebuild-switcher-1440": {
+  "differing_pixels": 785960,
+  "changed_bounding_box": {
+   "height": 900,
+   "width": 1417,
+   "x": 0,
+   "y": 0
+  }
+ },
+ "ru-original-vs-ru-rebuild-switcher-390": {
+  "differing_pixels": 230602,
+  "changed_bounding_box": {
+   "height": 1983,
+   "width": 390,
+   "x": 0,
+   "y": 0
+  }
+ }
+}

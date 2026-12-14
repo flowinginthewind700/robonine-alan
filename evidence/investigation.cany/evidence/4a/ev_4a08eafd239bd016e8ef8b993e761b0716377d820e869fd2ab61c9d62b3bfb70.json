@@ -1,0 +1,271 @@
+{
+  "id": "ev_4a08eafd239bd016e8ef8b993e761b0716377d820e869fd2ab61c9d62b3bfb70",
+  "subject": {
+    "kind": "website",
+    "name": "http://localhost:8080/ru.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 8,
+      "images": 0,
+      "links": 4,
+      "outline": 78
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 41,
+          "value": "#ffffff"
+        },
+        {
+          "count": 2,
+          "value": "#1b1b1b"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 41,
+          "value": "14px"
+        },
+        {
+          "count": 24,
+          "value": "12px"
+        },
+        {
+          "count": 7,
+          "value": "13px"
+        },
+        {
+          "count": 7,
+          "value": "16px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "38px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 66,
+          "value": "400"
+        },
+        {
+          "count": 10,
+          "value": "700"
+        },
+        {
+          "count": 5,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 81,
+          "value": "\"Segoe UI\", Arial, sans-serif"
+        }
+      ],
+      "max_widths": [],
+      "radii": [
+        {
+          "count": 35,
+          "value": "7px"
+        },
+        {
+          "count": 2,
+          "value": "6px"
+        },
+        {
+          "count": 1,
+          "value": "11px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.04) 0px 4px 12px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 87,
+          "value": "8px"
+        },
+        {
+          "count": 59,
+          "value": "10px"
+        },
+        {
+          "count": 48,
+          "value": "3px"
+        },
+        {
+          "count": 43,
+          "value": "6px"
+        },
+        {
+          "count": 26,
+          "value": "5px"
+        },
+        {
+          "count": 10,
+          "value": "7px"
+        },
+        {
+          "count": 9,
+          "value": "14px"
+        },
+        {
+          "count": 8,
+          "value": "18px"
+        },
+        {
+          "count": 7,
+          "value": "19px"
+        },
+        {
+          "count": 2,
+          "value": "4px"
+        },
+        {
+          "count": 2,
+          "value": "26px"
+        },
+        {
+          "count": 2,
+          "value": "23px"
+        },
+        {
+          "count": 1,
+          "value": "15px"
+        },
+        {
+          "count": 1,
+          "value": "12px"
+        },
+        {
+          "count": 1,
+          "value": "11px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 33,
+          "value": "#181818"
+        },
+        {
+          "count": 22,
+          "value": "#202020"
+        },
+        {
+          "count": 11,
+          "value": "#777777"
+        },
+        {
+          "count": 7,
+          "value": "#62625f"
+        },
+        {
+          "count": 4,
+          "value": "#666666"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff"
+        },
+        {
+          "count": 1,
+          "value": "#61615d"
+        },
+        {
+          "count": 1,
+          "value": "#575754"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/ru-rebuild-switcher",
+    "own_browser": true,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 900,
+        "sha256": "d10db66359200f255718ca8cd52107ba33fd4968bcc633e16d4177c046a04b0f",
+        "width": 1440
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 2306,
+        "sha256": "8788049201a11890190e8d4dc9e1f06f9f972ef337cbf637d69102d9ea22cc91",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Alan R06 · 13 узлов · Robonine",
+    "url": "http://localhost:8080/ru.html"
+  },
+  "summary": "Captured http://localhost:8080/ru.html: 2 screenshot(s), 78 outline items, 8 headings, 0 images, 4 links, 0 forms → /Users/yongtaof/dev/GitHub/robonine-alan/evidence/ru-rebuild-switcher.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    },
+    {
+      "code": "own_browser",
+      "message": "Opened in a new tab of your own browser: pages show what that browser is signed in to, so screenshots and page text may show your own account's data."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://localhost:8080/ru.html"
+    },
+    {
+      "kind": "path",
+      "value": "/Users/yongtaof/dev/GitHub/robonine-alan/evidence/ru-rebuild-switcher"
+    }
+  ],
+  "links": []
+}

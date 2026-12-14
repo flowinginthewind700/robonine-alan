@@ -1,5 +1,6 @@
-// Rebuilds the shipped single-file pages (site/index.html, site/ru.html) from
-// the readable source in src/, matching the original artifact's structure:
+// Rebuilds the shipped single-file pages (site/index.html, site/ru.html and
+// site/zh.html) from the readable source in src/, matching the original
+// artifact's structure:
 // inline CSS, inline JSON data, an asset loader that gunzips the .bin payloads
 // into placeholder <script> elements, and one esbuild IIFE bundle of the app.
 import { build } from 'esbuild';
@@ -47,6 +48,7 @@ mkdirSync('site', { recursive: true });
 for (const [template, output] of [
   ['src/template.html', 'site/index.html'],
   ['src/template.ru.html', 'site/ru.html'],
+  ['src/template.zh.html', 'site/zh.html'],
 ]) {
   let html = readFileSync(template, 'utf8');
   // Function replacer: bundle text contains $& etc., which a string replacement

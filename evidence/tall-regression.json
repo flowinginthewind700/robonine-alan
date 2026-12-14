@@ -1,0 +1,114 @@
+{
+ "en-load": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-explode": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-front": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-workspace": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-base": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-camera": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-mount": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-lift1190": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-rails": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-trays": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-kitso": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-kitnext": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-reset": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "en-settled": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-load": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-explode": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-front": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-workspace": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-base": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-camera": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-mount": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-lift1190": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-rails": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-trays": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-kitso": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-kitnext": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-reset": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ },
+ "ru-settled": {
+  "stage_identical": true,
+  "sidebar_identical_shift3": false
+ }
+}

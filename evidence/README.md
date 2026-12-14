@@ -36,3 +36,36 @@ The mirror serves exactly the bytes the live site serves.
 One defect was found and fixed during verification: the Russian error-handler
 string ("Ошибка 3D.") had been left in English in the first rebuild; after the
 fix the Russian pages compare identical as well.
+
+## Language switcher + Chinese (second pass)
+
+The rebuild gained a third locale (`zh.html`, fully translated markup and
+dynamic strings) and a three-language switcher (English / Русский / 中文) at
+the top of every page's sidebar; the current language is marked with
+`aria-current="page"`. `hreflang` alternates now list all three pages.
+
+- `zh-rebuild/` — `web_site_capture` of the Chinese page at 1440/390 px.
+- `rebuild-switcher/`, `ru-rebuild-switcher/` — captures of the updated en/ru
+  pages. Against the original artifact the only deltas are the new switcher
+  row and a uniform 3 px downward shift of the sidebar content below it
+  (plus one 1 px section-border rounding row); the 3D stage is untouched.
+- `walkthrough-tall-*` — the 14-step interaction script re-run at 1440x2000 on
+  the original en/ru, the rebuilt en/ru and the Chinese page. The taller
+  viewport matters: `web_walkthrough_record` clicks at element coordinates
+  without scrolling, so at 900 px height the below-the-fold controls were
+  no-ops. At 2000 px all 14 steps act on every page (5 x 14/14 ok).
+  `tall-regression.json`: the stage is pixel-identical in all 28 en/ru step
+  pairs; the sidebar matches at the 3 px header offset. The Chinese run's
+  states visibly change (explode, kit swap to Seeed SO-101 with the translated
+  status line, workspace points) and all dynamic strings render in Chinese.
+- `walkthrough-lang-nav/` — switcher navigation en -> zh -> ru -> en, each
+  hop confirmed by the step URLs.
+- `comparison.json` — both passes' results.
+
+Browser notes: the engine's own headless Chrome launch lacks
+`--enable-unsafe-swiftshader`, which this machine's Chrome needs for software
+WebGL, so WebGL context creation was intermittently failing. The second pass
+attached the tools to a Chrome started with that flag via a loopback CDP
+endpoint (`--cdp-endpoint http://127.0.0.1:9222`), the supported attach path.
+Also note the evidence store is content-addressed: an identical re-run reuses
+the existing record (same evidence id, unchanged file mtime).

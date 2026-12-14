@@ -1,0 +1,1987 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 1,
+      "navigation": 2
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": []
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 41,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "#1b1b1b"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 41,
+        "value": "14px"
+      },
+      {
+        "count": 24,
+        "value": "12px"
+      },
+      {
+        "count": 7,
+        "value": "13px"
+      },
+      {
+        "count": 7,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 66,
+        "value": "400"
+      },
+      {
+        "count": 10,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "600"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 81,
+        "value": "\"Segoe UI\", Arial, sans-serif"
+      }
+    ],
+    "max_widths": [],
+    "radii": [
+      {
+        "count": 35,
+        "value": "7px"
+      },
+      {
+        "count": 2,
+        "value": "6px"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.04) 0px 4px 12px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 87,
+        "value": "8px"
+      },
+      {
+        "count": 59,
+        "value": "10px"
+      },
+      {
+        "count": 48,
+        "value": "3px"
+      },
+      {
+        "count": 43,
+        "value": "6px"
+      },
+      {
+        "count": 26,
+        "value": "5px"
+      },
+      {
+        "count": 10,
+        "value": "7px"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "18px"
+      },
+      {
+        "count": 7,
+        "value": "19px"
+      },
+      {
+        "count": 2,
+        "value": "4px"
+      },
+      {
+        "count": 2,
+        "value": "26px"
+      },
+      {
+        "count": 2,
+        "value": "23px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 33,
+        "value": "#181818"
+      },
+      {
+        "count": 22,
+        "value": "#202020"
+      },
+      {
+        "count": 11,
+        "value": "#777777"
+      },
+      {
+        "count": 7,
+        "value": "#62625f"
+      },
+      {
+        "count": 4,
+        "value": "#666666"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#61615d"
+      },
+      {
+        "count": 1,
+        "value": "#575754"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Alan"
+    },
+    {
+      "level": 2,
+      "text": "Rear rails"
+    },
+    {
+      "level": 2,
+      "text": "Arms"
+    },
+    {
+      "level": 2,
+      "text": "Carriage camera"
+    },
+    {
+      "level": 2,
+      "text": "Workspace"
+    },
+    {
+      "level": 2,
+      "text": "Layout"
+    },
+    {
+      "level": 2,
+      "text": "Components"
+    },
+    {
+      "level": 2,
+      "text": "Dimensions"
+    }
+  ],
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "h": 103,
+          "heading": "Alan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 160,
+          "y": 27
+        },
+        {
+          "background": "#ffffff",
+          "gap": 4,
+          "h": 43,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 4,
+          "tag": "nav",
+          "w": 250,
+          "y": 829
+        },
+        {
+          "background": "#ffffff",
+          "h": 900,
+          "heading": "Rear rails",
+          "pad": [
+            26,
+            23,
+            26,
+            23
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 300,
+          "y": 0
+        },
+        {
+          "h": 278,
+          "heading": "Rear rails",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 61
+        },
+        {
+          "h": 194,
+          "heading": "Arms",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 358
+        },
+        {
+          "h": 131,
+          "heading": "Carriage camera",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 571
+        },
+        {
+          "h": 169,
+          "heading": "Workspace",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 722
+        },
+        {
+          "h": 235,
+          "heading": "Layout",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 253,
+          "y": 910
+        },
+        {
+          "h": 382,
+          "heading": "Components",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 253,
+          "y": 1164
+        },
+        {
+          "h": 151,
+          "heading": "Dimensions",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 253,
+          "y": 1565
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 14,
+        "h1": 38,
+        "h2": 16,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "h": 88,
+          "heading": "Alan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 141,
+          "y": 13
+        },
+        {
+          "background": "#ffffff",
+          "gap": 4,
+          "h": 43,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 2,
+          "tag": "nav",
+          "w": 210,
+          "y": 846
+        },
+        {
+          "background": "#ffffff",
+          "h": 900,
+          "heading": "Rear rails",
+          "pad": [
+            18,
+            12,
+            18,
+            12
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 240,
+          "y": 0
+        },
+        {
+          "h": 297,
+          "heading": "Rear rails",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 215,
+          "y": 75
+        },
+        {
+          "h": 213,
+          "heading": "Arms",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 215,
+          "y": 391
+        },
+        {
+          "h": 131,
+          "heading": "Carriage camera",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 215,
+          "y": 624
+        },
+        {
+          "h": 169,
+          "heading": "Workspace",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 215,
+          "y": 774
+        },
+        {
+          "h": 235,
+          "heading": "Layout",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 215,
+          "y": 963
+        },
+        {
+          "h": 382,
+          "heading": "Components",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 215,
+          "y": 1217
+        },
+        {
+          "h": 151,
+          "heading": "Dimensions",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 215,
+          "y": 1618
+        }
+      ],
+      "page_h": 900,
+      "page_w": 830,
+      "type": {
+        "body": 14,
+        "h1": 28,
+        "h2": 16,
+        "h3": 0
+      },
+      "width": 830
+    },
+    {
+      "blocks": [
+        {
+          "h": 42,
+          "heading": "Alan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 122,
+          "y": 8
+        },
+        {
+          "background": "#ffffff",
+          "gap": 4,
+          "h": 42,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 201,
+          "y": 433
+        },
+        {
+          "background": "#ffffff",
+          "h": 1762,
+          "heading": "Rear rails",
+          "pad": [
+            15,
+            20,
+            15,
+            20
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 650,
+          "y": 486
+        },
+        {
+          "h": 278,
+          "heading": "Rear rails",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 610,
+          "y": 536
+        },
+        {
+          "h": 194,
+          "heading": "Arms",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 610,
+          "y": 833
+        },
+        {
+          "h": 112,
+          "heading": "Carriage camera",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 610,
+          "y": 1046
+        },
+        {
+          "h": 150,
+          "heading": "Workspace",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 610,
+          "y": 1178
+        },
+        {
+          "h": 235,
+          "heading": "Layout",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 610,
+          "y": 1347
+        },
+        {
+          "h": 382,
+          "heading": "Components",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 610,
+          "y": 1601
+        },
+        {
+          "h": 131,
+          "heading": "Dimensions",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 610,
+          "y": 2002
+        }
+      ],
+      "page_h": 2248,
+      "page_w": 650,
+      "type": {
+        "body": 14,
+        "h1": 20,
+        "h2": 16,
+        "h3": 0
+      },
+      "width": 650
+    },
+    {
+      "blocks": [
+        {
+          "h": 42,
+          "heading": "Alan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 122,
+          "y": 8
+        },
+        {
+          "background": "#ffffff",
+          "gap": 4,
+          "h": 42,
+          "pad": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 201,
+          "y": 433
+        },
+        {
+          "background": "#ffffff",
+          "h": 1801,
+          "heading": "Rear rails",
+          "pad": [
+            15,
+            20,
+            15,
+            20
+          ],
+          "per_row": 3,
+          "tag": "aside",
+          "w": 390,
+          "y": 486
+        },
+        {
+          "h": 278,
+          "heading": "Rear rails",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 536
+        },
+        {
+          "h": 194,
+          "heading": "Arms",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 833
+        },
+        {
+          "h": 131,
+          "heading": "Carriage camera",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 1046
+        },
+        {
+          "h": 150,
+          "heading": "Workspace",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 1197
+        },
+        {
+          "h": 235,
+          "heading": "Layout",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 350,
+          "y": 1366
+        },
+        {
+          "h": 382,
+          "heading": "Components",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 350,
+          "y": 1620
+        },
+        {
+          "h": 131,
+          "heading": "Dimensions",
+          "pad": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 350,
+          "y": 2021
+        }
+      ],
+      "page_h": 2287,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 20,
+        "h2": 16,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://localhost:8080/ru.html",
+      "text": "Русский"
+    },
+    {
+      "href": "http://localhost:8080/zh.html",
+      "text": "中文"
+    },
+    {
+      "href": "http://localhost:8080/preview.png",
+      "text": "Preview"
+    },
+    {
+      "href": "http://localhost:8080/NOTICE.txt",
+      "text": "Licenses"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 103,
+        "w": 160,
+        "x": 32,
+        "y": 27
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 160,
+        "x": 32,
+        "y": 65
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "38px 700",
+      "tag": "h1",
+      "text": "Alan"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 43,
+        "w": 250,
+        "x": 445,
+        "y": 829
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "background": "#1b1b1b",
+      "box": {
+        "h": 31,
+        "w": 37,
+        "x": 451,
+        "y": 835
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "3D"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 31,
+        "w": 50,
+        "x": 492,
+        "y": 835
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Front"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 31,
+        "w": 46,
+        "x": 546,
+        "y": 835
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Side"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 31,
+        "w": 41,
+        "x": 596,
+        "y": 835
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Top"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 31,
+        "w": 48,
+        "x": 641,
+        "y": 835
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "button",
+      "text": "Rear"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 900,
+        "w": 300,
+        "x": 1140,
+        "y": 0
+      },
+      "color": "#181818",
+      "depth": 2,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 139,
+        "x": 1164,
+        "y": 26
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "14px 400",
+      "role": "navigation",
+      "tag": "div",
+      "text": "English Русский 中文"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 45,
+        "x": 1225,
+        "y": 28
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "12px 400",
+      "href": "http://localhost:8080/ru.html",
+      "tag": "a",
+      "text": "Русский"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 24,
+        "x": 1279,
+        "y": 26
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "12px 400",
+      "href": "http://localhost:8080/zh.html",
+      "tag": "a",
+      "text": "中文"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 43,
+        "x": 1317,
+        "y": 28
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "12px 400",
+      "href": "http://localhost:8080/preview.png",
+      "tag": "a",
+      "text": "Preview"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 47,
+        "x": 1370,
+        "y": 28
+      },
+      "color": "#666666",
+      "depth": 5,
+      "font": "12px 400",
+      "href": "http://localhost:8080/NOTICE.txt",
+      "tag": "a",
+      "text": "Licenses"
+    },
+    {
+      "box": {
+        "h": 278,
+        "w": 253,
+        "x": 1164,
+        "y": 61
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 61
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Rear rails"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 122
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Rear view"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 122
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 253,
+        "x": 1164,
+        "y": 162
+      },
+      "color": "#202020",
+      "depth": 4,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Show both shelves"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 209
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 238
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 271
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 300
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "box": {
+        "h": 194,
+        "w": 253,
+        "x": 1164,
+        "y": 358
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 358
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Arms"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 222,
+        "x": 1195,
+        "y": 390
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "14px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X Remove arm",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 212,
+        "x": 1205,
+        "y": 431
+      },
+      "color": "#000000",
+      "depth": 5,
+      "font": "14px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X Remove arm",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 472
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Match left"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 472
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Next pair"
+    },
+    {
+      "box": {
+        "h": 131,
+        "w": 253,
+        "x": 1164,
+        "y": 571
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 571
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Carriage camera"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 603
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Camera view"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 603
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Mount"
+    },
+    {
+      "box": {
+        "h": 169,
+        "w": 253,
+        "x": 1164,
+        "y": 722
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 722
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Workspace"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 754
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Top of frame"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 754
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Base"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 794
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Overlap"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 794
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Both arms"
+    },
+    {
+      "box": {
+        "h": 235,
+        "w": 253,
+        "x": 1164,
+        "y": 910
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 910
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Layout"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 968
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 80,
+        "x": 1164,
+        "y": 994
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "390"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 80,
+        "x": 1250,
+        "y": 994
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "790"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 80,
+        "x": 1337,
+        "y": 994
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "1190"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 17,
+        "w": 253,
+        "x": 1164,
+        "y": 1066
+      },
+      "color": "#101010",
+      "depth": 4,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "range"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 1092
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Explode"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 1092
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Assemble"
+    },
+    {
+      "box": {
+        "h": 382,
+        "w": 253,
+        "x": 1164,
+        "y": 1164
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 1164
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Components"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1201
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1196
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1227
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1222
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1253
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1248
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1279
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1274
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1305
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1300
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1331
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1326
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1357
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1352
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1383
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1378
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1409
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1404
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1435
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1430
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1168,
+        "y": 1461
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "13.3333px 400",
+      "name": "",
+      "placeholder": "",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 41,
+        "x": 1376,
+        "y": 1456
+      },
+      "color": "#777777",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "button",
+      "text": "Isolate"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1164,
+        "y": 1493
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Hide covers"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 34,
+        "w": 124,
+        "x": 1294,
+        "y": 1493
+      },
+      "color": "#202020",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Show all"
+    },
+    {
+      "box": {
+        "h": 151,
+        "w": 253,
+        "x": 1164,
+        "y": 1565
+      },
+      "color": "#181818",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 253,
+        "x": 1164,
+        "y": 1565
+      },
+      "color": "#181818",
+      "depth": 4,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Dimensions"
+    },
+    {
+      "background": "#1b1b1b",
+      "box": {
+        "h": 34,
+        "w": 253,
+        "x": 1164,
+        "y": 1735
+      },
+      "color": "#ffffff",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "Reset view"
+    },
+    {
+      "box": {
+        "h": 58,
+        "w": 253,
+        "x": 1164,
+        "y": 1783
+      },
+      "color": "#181818",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Layout model with simplified electronics and hardware. Use the STEP files for precise measurements."
+    }
+  ],
+  "own_browser": true,
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "RobonineR06 / 3D Alan 2 × SO-ARM102 Drag to orbit Right-drag to pan Scroll to zoom 3D Front Side Top Rear English Русский 中文 Preview Licenses Rear rails 20 × 20 mm · 6 mm T-slot · 156 mm centres Rear view Isolate Show both shelves Left shelf 920 mm Right shelf 685 mm Arms Left SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X Remove arm Right SO-ARM102 Seeed SO-101 I2RT YAM AgileX PiPER-X Remove arm Match left Next pair Standard configuration · 460 mm centres. Carriage camera Camera view Mount 45° down · 360 mm above the mounts. Assumed vertical field of view 72°. Workspace Top of frame Base Overlap Both arms 460 mm between shoulder axes. Both arms face forward. Layout Mount height 790 mm 390 790 1190 Exploded view 0% Explode Assemble Components Left · SO-ARM102 Isolate Right · SO-ARM102 Isolate Carriage and mounts Isolate Lift and mast Isolate Mast covers Isolate Sensors and stop Isolate Body panels Isolate Frame and support Isolate Running gear Isolate Carriage camera Isolate Rear rails Isolate Hide covers Show all Dimensions Full assembly 668.7 × 652 × 1426 Length × width × height, mm. Select a part to measure it. Double-click to focus. Reset view Layout model with simplified electronics and hardware. Use the STEP files for precise measurements.",
+  "title": "Alan R06 · 13 components · Robonine",
+  "url": "http://localhost:8080/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}
